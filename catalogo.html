@@ -1,0 +1,1229 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Tablas de asado grabadas con tu escudo, tu nombre o tu frase, hechas en Corrientes. También carteles para quinchos, mates, jarros, vasos y botellas. Envíos a todo el país.">
+<meta property="og:title" content="Lo Rústico · Armá tu tabla">
+<meta property="og:description" content="Tablas de asado grabadas con tu escudo, tu nombre o tu frase, hechas en Corrientes. También carteles para quinchos, mates, jarros, vasos y botellas. Envíos a todo el país.">
+<meta property="og:image" content="https://lorustico.com.ar/s/compartir.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://lorustico.com.ar/catalogo.html">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#2a160a">
+<link rel="icon" href="s/logo.jpg">
+</head><body><style>
+  .volver-bar { position: sticky; top: 0; z-index: 100; background: #1e1108; border-bottom: 1px solid rgba(233,162,59,.35); }
+  .volver-bar a { display: inline-flex; align-items: center; gap: 8px; padding: 12px 18px; color: #f8ecd8; font: 600 15px Lora, Georgia, serif; text-decoration: none; }
+  .mini-board { top: 46px !important; }
+  .volver-bar a:hover, .volver-bar a:focus-visible { color: #e9a23b; }
+</style>
+<div class="volver-bar"><a href="index.html">&larr; Volver a la página de Lo Rústico</a></div><meta charset="utf-8">
+<title>Catálogo Lo Rústico</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;800&family=Lora:ital,wght@0,400;0,600;0,700;1,400&family=Satisfy&family=Great+Vibes&family=Pacifico&family=Rye&family=Bebas+Neue&family=Permanent+Marker&display=swap">
+<style>
+  /* Layout: una sola columna tipo "orden de taller"; en pantallas anchas, vista previa fija a la derecha */
+  :root {
+    --kraft: #efe3cf;      /* fondo papel madera */
+    --kraft-2: #e5d4b8;    /* superficies */
+    --card: #fbf6ec;       /* tarjetas */
+    --ink: #2e1a0c;        /* texto principal (tinta de pirograbado) */
+    --ink-soft: #6b4a31;   /* texto secundario */
+    --ember: #b5501d;      /* acento: brasa */
+    --ember-deep: #8e3a10;
+    --gold: #d9a24e;
+    --wa: #1f8a46;         /* WhatsApp */
+    --line: #d2bd9b;
+    --font-display: 'Cinzel', 'Times New Roman', serif;
+    --font-body: 'Lora', Georgia, serif;
+    --font-burn: 'Satisfy', 'Brush Script MT', cursive;
+    color-scheme: light;
+  }
+  * { box-sizing: border-box; }
+  body {
+    background: var(--kraft);
+    color: var(--ink);
+    font-family: var(--font-body);
+    font-size: 16px; line-height: 1.5;
+    padding-left: max(16px, env(safe-area-inset-left, 0px));
+    padding-right: max(16px, env(safe-area-inset-right, 0px));
+    padding-block: 0 48px;
+  }
+  .wrap { max-width: 1120px; margin: 0 auto; }
+
+  /* ---------- cabecera ---------- */
+  header.top {
+    display: grid; justify-items: center; gap: 10px;
+    padding-block: 22px 8px; text-align: center;
+  }
+  /* banner con el logo nuevo (sin tocar) sobre madera con hiedra */
+  .banner-logo { width: 100%; border-radius: 18px; overflow: hidden; position: relative; display: grid; justify-items: center; gap: 8px;
+                 padding: 22px 16px 18px; background: url('img/fondo-hiedra.jpg') center/cover; box-shadow: 0 10px 24px rgba(46,26,12,.3); }
+  .banner-logo::before { content: ""; position: absolute; inset: 0; background: rgba(22,8,4,.55); }
+  .banner-logo > * { position: relative; }
+  .logo { width: min(420px, 82vw); display: block; filter: drop-shadow(0 0 12px rgba(255,170,60,.55)); }
+  .lema { font-family: var(--font-burn); font-size: 1.35rem; color: #f8ecd8; }
+  .lema em { font-style: normal; color: #e9a23b; }
+  .intro { max-width: 34rem; color: var(--ink-soft); margin: 0; text-wrap: balance; }
+
+  /* ---------- pasos ---------- */
+  .steps { display: flex; gap: 6px; justify-content: center; flex-wrap: wrap; margin: 18px 0 6px; padding: 0; list-style: none; }
+  .steps button {
+    font: 600 .86rem var(--font-body); color: var(--ink-soft);
+    background: transparent; border: 1.5px solid var(--line); border-radius: 999px;
+    padding: 7px 14px; cursor: pointer; display: flex; align-items: center; gap: 7px;
+  }
+  .steps button .n { width: 22px; height: 22px; border-radius: 50%; display: grid; place-items: center;
+                     background: var(--kraft-2); font-size: .8rem; }
+  .steps button[aria-current="step"] { border-color: var(--ember); color: var(--ink); background: var(--card); }
+  .steps button[aria-current="step"] .n { background: var(--ember); color: #fff; }
+  .steps button.done .n { background: var(--ink); color: var(--kraft); }
+  .steps button:focus-visible, .opt:focus-visible, .btn:focus-visible, .pos button:focus-visible { outline: 3px solid var(--ember); outline-offset: 2px; }
+
+  main.grid { display: grid; grid-template-columns: 1fr; gap: 22px; margin-top: 14px; }
+  @media (min-width: 900px) {
+    main.grid { grid-template-columns: minmax(0, 1fr) 380px; align-items: start; }
+    .preview-box { position: sticky; top: calc(env(safe-area-inset-top, 0px) + 16px); }
+  }
+  section.panel { min-width: 0; }
+  /* en el celular, en el paso de ubicación: primero las opciones (con la tablita fija arriba) y el pedido completo al final */
+  @media (max-width: 899px) {
+    main.grid[data-step="3"] #p3 { padding-top: calc(min(62vw, 300px) * .625 + 30px); }
+  }
+  h2 { font-family: var(--font-display); font-weight: 800; font-size: 1.35rem; letter-spacing: .02em; margin: 0 0 4px; text-wrap: balance; }
+  .hint { color: var(--ink-soft); margin: 0 0 14px; font-size: .95rem; }
+
+  /* ---------- opciones (modelos / dibujos) ---------- */
+  .options { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 210px), 1fr)); gap: 14px; }
+  .options.small { grid-template-columns: repeat(auto-fill, minmax(min(100%, 150px), 1fr)); }
+  @media (max-width: 420px) { .options.small { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  .opt {
+    text-align: left; font: inherit; color: inherit; cursor: pointer;
+    background: var(--card); border: 2px solid transparent; border-radius: 14px; padding: 0; overflow: hidden;
+    box-shadow: 0 2px 0 var(--line); display: flex; flex-direction: column;
+    transition: transform .15s, border-color .15s;
+  }
+  .opt:hover { transform: translateY(-2px); }
+  .opt[aria-pressed="true"] { border-color: var(--ember); box-shadow: 0 0 0 3px rgba(181,80,29,.18); }
+  .opt .ph { aspect-ratio: 16/10; width: 100%; max-width: 100%; object-fit: cover; display: block; background: var(--kraft-2); }
+  .options.small .opt .ph { aspect-ratio: 1/1; object-fit: contain; background: #e9d7b8; }
+  .opt .body { padding: 10px 12px 12px; display: grid; gap: 2px; }
+  .opt .name { font-weight: 700; }
+  .opt .meta { color: var(--ink-soft); font-size: .86rem; }
+  .opt { position: relative; }
+  .opt:disabled { cursor: not-allowed; transform: none; }
+  .opt:disabled > :not(.nostock) { opacity: .5; filter: grayscale(.8); }
+  .opt .nostock { position: absolute; top: 10px; left: -4px; z-index: 2; background: #b3261e; color: #fff; font-weight: 800;
+                  font-size: .78rem; letter-spacing: .06em; text-transform: uppercase; padding: 4px 10px; border-radius: 0 6px 6px 0;
+                  box-shadow: 0 2px 6px rgba(0,0,0,.3); }
+  .opt .code { font-size: .72rem; font-weight: 700; letter-spacing: .06em; color: var(--ink-soft); font-variant-numeric: tabular-nums; }
+  .opt .price { font-weight: 700; color: var(--ember-deep); font-variant-numeric: tabular-nums; margin-top: 4px; }
+  .opt .tag { font-size: .72rem; letter-spacing: .08em; text-transform: uppercase; color: #fff; background: var(--ink);
+              align-self: start; padding: 2px 7px; border-radius: 4px; margin-bottom: 4px; }
+  .opt .soon { aspect-ratio: 16/10; display: grid; place-items: center; background: #7a3b22; }
+  .opt .soon svg { width: 82%; }
+  /* foto real de la tabla (recortada, sin fondo) sobre madera blanca */
+  .opt .soon.real { position: relative; background: #efe6da url('img/fondo-blanco.jpg') center/600px; }
+  .opt .soon.real img { position: absolute; left: 6%; top: 7%; width: 88%; height: 86%; object-fit: contain; filter: drop-shadow(0 6px 8px rgba(60,30,8,.35)); }
+  .opt .tag-real { position: absolute; right: 8px; top: 8px; background: rgba(42,22,10,.8); color: #fff3dc; font-size: .68rem; letter-spacing: .08em; text-transform: uppercase; padding: 3px 7px; border-radius: 4px; }
+
+  /* categorías */
+  .cats { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; margin-bottom: 12px; }
+  .cats:empty { display: none; }
+  .backcat { font: 600 .92rem var(--font-body); color: var(--ember-deep); background: transparent; border: 1.5px solid var(--line);
+             border-radius: 999px; padding: 7px 14px; cursor: pointer; }
+  .backcat:focus-visible { outline: 3px solid var(--ember); outline-offset: 2px; }
+  .catname { font-family: var(--font-display); font-size: 1.05rem; }
+  .catcard .ph { object-fit: cover !important; }
+  .catcard .name { font-family: var(--font-display); font-weight: 800; font-size: 1.02rem; }
+  .ph-icon { display: grid; place-items: center; font-size: 3rem; }
+
+  /* idea propia */
+  .own { margin-top: 16px; background: var(--card); border: 2px dashed var(--line); border-radius: 14px; padding: 14px; display: grid; gap: 10px; }
+  .own[data-active="true"] { border-color: var(--ember); border-style: solid; }
+  .own label.file { display: inline-flex; gap: 8px; align-items: center; cursor: pointer; font-weight: 600; color: var(--ember-deep); }
+  .own input[type=file] { font: inherit; max-width: 100%; }
+  .own textarea { width: 100%; min-height: 70px; font: inherit; padding: 8px 10px; border-radius: 10px; border: 1.5px solid var(--line); background: #fff; color: var(--ink); }
+
+  /* texto */
+  .field { display: grid; gap: 6px; max-width: 30rem; }
+  .field label { font-weight: 600; }
+  .field input[type=text] { font: inherit; font-size: 1.1rem; padding: 10px 12px; border-radius: 10px; border: 1.5px solid var(--line); background: #fff; color: var(--ink); }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+  .chip { font: inherit; font-size: .88rem; border: 1.5px solid var(--line); background: var(--card); color: var(--ink); padding: 6px 12px; border-radius: 999px; cursor: pointer; }
+  .chip:hover { border-color: var(--ember); }
+
+  /* letras */
+  .sub { font-family: var(--font-display); font-size: 1rem; margin: 22px 0 10px; letter-spacing: .03em; }
+  .fonts { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 200px), 1fr)); gap: 10px; }
+  .font { font: inherit; text-align: left; cursor: pointer; background: var(--card); color: var(--ink); border: 2px solid var(--line);
+          border-radius: 12px; padding: 10px 12px; display: grid; gap: 2px; min-width: 0; }
+  .font[aria-pressed="true"] { border-color: var(--ember); background: #fff; box-shadow: 0 0 0 3px rgba(181,80,29,.15); }
+  .font:focus-visible { outline: 3px solid var(--ember); outline-offset: 2px; }
+  .font .sample { font-size: 1.6rem; line-height: 1.25; color: #3a1d0b; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .font .fname { font-size: .78rem; color: var(--ink-soft); letter-spacing: .04em; text-transform: uppercase; }
+
+  /* posición */
+  .pos { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 230px), 1fr)); gap: 10px; }
+  .pos button { font: inherit; font-weight: 600; background: var(--card); color: var(--ink); border: 2px solid var(--line); border-radius: 12px; padding: 12px; cursor: pointer; display: flex; gap: 10px; align-items: center; }
+  .pos button[aria-pressed="true"] { border-color: var(--ember); background: #fff; }
+  .pos .mini { width: 64px; height: 40px; border-radius: 5px; background: #e2c497; position: relative; flex: none; }
+  .pos .mini i { position: absolute; background: var(--ink); border-radius: 3px; opacity: .85; }
+  .pos .mini b { position: absolute; background: var(--ember); border-radius: 2px; }
+  .pos button { text-align: left; font-size: .9rem; line-height: 1.3; }
+  .sizes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+  .size { font: inherit; text-align: left; background: var(--card); color: var(--ink); border: 2px solid var(--line); border-radius: 12px;
+          padding: 12px; cursor: pointer; display: flex; gap: 10px; align-items: center; min-width: 0; }
+  .size[aria-pressed="true"] { border-color: var(--ember); background: #fff; box-shadow: 0 0 0 3px rgba(181,80,29,.15); }
+  .size:focus-visible { outline: 3px solid var(--ember); outline-offset: 2px; }
+  .size small { display: block; color: var(--ember-deep); font-size: .78rem; font-weight: 600; }
+  .size .mini { width: 64px; height: 40px; border-radius: 5px; background: #e2c497; position: relative; flex: none; }
+  .size .mini i { position: absolute; background: var(--ink); border-radius: 3px; opacity: .85; }
+  @media (max-width: 420px) { .sizes { grid-template-columns: 1fr; } }
+
+  .nav { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 20px; }
+  .btn { font: 700 1rem var(--font-body); border-radius: 12px; padding: 12px 18px; cursor: pointer; border: 2px solid var(--ink); background: transparent; color: var(--ink); }
+  .btn.primary { background: var(--ember); border-color: var(--ember); color: #fff; }
+  .btn.primary:disabled { opacity: .45; cursor: not-allowed; }
+
+  /* ---------- vista previa ---------- */
+  .preview-box { background: var(--card); border-radius: 18px; padding: 14px; box-shadow: 0 2px 0 var(--line), 0 14px 30px rgba(46,26,12,.12); display: grid; gap: 12px; min-width: 0; }
+  .preview-box h3 { font-family: var(--font-display); font-size: 1rem; margin: 0; letter-spacing: .04em; }
+  .board-wrap { position: relative; width: 100%; aspect-ratio: 400/250; container-type: inline-size; }
+  .board-wrap svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+  .burn { position: absolute; pointer-events: none; mix-blend-mode: multiply; }
+  .burn.art { max-width: 40%; max-height: 50%; }
+  .burn.art img { display: block; max-width: 100%; max-height: 100%; width: auto; height: auto; }
+  .burn.txt { font-family: var(--font-burn); color: #3a1d0b; opacity: .92; white-space: nowrap; font-size: 7.2cqw; line-height: 1; text-align: center; overflow: hidden; }
+  .burn.ownph { border: 2px dashed rgba(58,29,11,.6); color: #3a1d0b; font-size: 3cqw; display: grid; place-items: center; text-align: center; padding: 4px; font-family: var(--font-body); }
+  .burn.ownph img { max-width: 100%; max-height: 100%; filter: grayscale(1) contrast(1.4); opacity: .85; }
+  .disclaimer { font-size: .78rem; color: var(--ink-soft); margin: 0; }
+  /* tablita fija arriba mientras se elige la ubicación (celular) */
+  .mini-board { position: fixed; top: 0; left: 50%; transform: translateX(-50%); z-index: 50; background: var(--card);
+                padding: 6px 8px 4px; border-radius: 0 0 14px 14px; box-shadow: 0 8px 20px rgba(46,26,12,.3); }
+  .mini-board[hidden] { display: none; }
+  .mini-board .mb-in { overflow: hidden; position: relative; }
+  .mini-board .mb-in > div { transform-origin: 0 0; position: absolute; top: 0; left: 0; }
+  .mini-board small { display: block; text-align: center; font-size: .7rem; color: var(--ink-soft); font-weight: 600; }
+  /* foto de la tabla para mandar */
+  .photo-btn { font: 700 .98rem var(--font-body); border-radius: 14px; padding: 12px; cursor: pointer; border: 2px solid var(--wa); background: #fff; color: #14602f; }
+  .shot { position: fixed; inset: 0; z-index: 60; background: rgba(30,16,8,.82); display: grid; place-items: center; padding: 16px; }
+  .shot[hidden] { display: none; }
+  .shot .card { background: var(--card); border-radius: 16px; padding: 14px; max-width: 560px; width: 100%; display: grid; gap: 10px; max-height: 100%; overflow: auto; }
+  .shot img { width: 100%; height: auto; border-radius: 10px; display: block; }
+  .shot p { margin: 0; font-size: .9rem; }
+  .shot .row { display: flex; gap: 8px; flex-wrap: wrap; }
+  .shot .row .btn { flex: 1 1 140px; }
+
+  .summary { display: grid; gap: 6px; margin: 0; padding: 0; list-style: none; font-size: .93rem; }
+  .summary li { display: flex; justify-content: space-between; gap: 10px; border-bottom: 1px dashed var(--line); padding-bottom: 5px; }
+  .summary li span:first-child { color: var(--ink-soft); }
+  .summary li span:last-child { text-align: right; font-weight: 600; min-width: 0; overflow-wrap: anywhere; }
+  .total { display: flex; justify-content: space-between; align-items: baseline; font-family: var(--font-display); font-weight: 800; font-size: 1.15rem; }
+  .total b { color: var(--ember-deep); font-variant-numeric: tabular-nums; }
+
+  .send { display: grid; gap: 8px; }
+  a.wa { display: flex; align-items: center; justify-content: center; gap: 10px; text-decoration: none; background: var(--wa); color: #fff; font-weight: 700; font-size: 1.05rem; padding: 14px; border-radius: 14px; box-shadow: 0 4px 0 #14602f; }
+  a.wa[aria-disabled="true"] { opacity: .45; pointer-events: none; }
+  a.wa svg { width: 26px; height: 26px; flex: none; }
+  .copyrow { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; font-size: .88rem; color: var(--ink-soft); }
+  .copyrow button { font: inherit; font-weight: 600; border: 1.5px solid var(--line); background: transparent; color: var(--ink); border-radius: 8px; padding: 5px 10px; cursor: pointer; }
+  .copyrow .num { user-select: all; font-weight: 700; color: var(--ink); }
+  textarea#msgFallback { width: 100%; min-height: 110px; font: inherit; font-size: .85rem; border-radius: 10px; border: 1.5px solid var(--line); padding: 8px; }
+
+  footer.foot { margin-top: 34px; text-align: center; color: var(--ink-soft); display: grid; gap: 6px; justify-items: center; font-size: .92rem; }
+  .ex-note { display: inline-block; font-size: .75rem; background: var(--kraft-2); border-radius: 6px; padding: 2px 8px; color: var(--ink-soft); }
+
+  /* ---------- también grabamos: jarros y botellas ---------- */
+  .mas { margin-top: 38px; }
+  .mas h2 { font-family: var(--font-display); margin: 0 0 4px; }
+  .mas .hint { margin: 0 0 16px; }
+  .prods { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 16px; }
+  .prod { background: var(--card); border: 1.5px solid var(--line); border-radius: 16px; overflow: hidden; display: flex; flex-direction: column; }
+  .prod img { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; }
+  .prod .foto { position: relative; }
+  .prod .gratis { position: absolute; top: 10px; left: 10px; background: var(--ember-deep); color: #fff; font-weight: 800; font-size: .78rem; letter-spacing: .04em; padding: 6px 10px; border-radius: 999px; box-shadow: 0 2px 8px rgba(0,0,0,.35); }
+  .prod .info { padding: 12px 14px 14px; display: grid; gap: 4px; flex: 1; }
+  .prod .nom { font-weight: 700; font-size: 1.02rem; }
+  .prod .det { color: var(--ink-soft); font-size: .88rem; }
+  .prod .pr { font-family: var(--font-display); font-weight: 700; font-size: 1.25rem; color: var(--ember-deep); margin-top: 2px; }
+  .prod .cod { font-size: .75rem; color: var(--ink-soft); }
+  .prod a.pedir { margin-top: 8px; display: flex; align-items: center; justify-content: center; gap: 8px; padding: 10px 12px;
+    border-radius: 999px; background: var(--wa); color: #fff; font-weight: 700; text-decoration: none; font-size: .92rem; }
+  .prod a.pedir svg { width: 18px; height: 18px; }
+  .prod.sin-stock img { filter: grayscale(.8); opacity: .7; }
+
+  @media (prefers-reduced-motion: reduce) { .opt { transition: none; } .opt:hover { transform: none; } }
+</style>
+
+<div class="wrap">
+  <header class="top">
+    <div class="banner-logo">
+      <img class="logo" src="img/logo-nuevo.png" alt="Lo Rústico">
+      <div class="lema">no vende tablas, <em>vende emociones</em></div>
+    </div>
+    <p class="intro">Armá tu tabla personalizada en 4 pasos. Al final me mandás el pedido por WhatsApp y lo terminamos de charlar juntos.</p>
+  </header>
+
+  <ol class="steps" id="steps">
+    <li><button type="button" data-go="0"><span class="n">1</span>Tabla</button></li>
+    <li><button type="button" data-go="1"><span class="n">2</span>Dibujo</button></li>
+    <li><button type="button" data-go="2"><span class="n">3</span>Texto</button></li>
+    <li><button type="button" data-go="3"><span class="n">4</span>Ubicación</button></li>
+  </ol>
+
+  <main class="grid">
+    <div>
+      <!-- PASO 1 -->
+      <section class="panel" id="p0">
+        <h2>Elegí tu tabla</h2>
+        <p class="hint">Todas llevan canaleta para los jugos y van curadas, listas para usar.</p>
+        <div class="options" id="models"></div>
+      </section>
+
+      <!-- PASO 2 -->
+      <section class="panel" id="p1" hidden>
+        <h2>Elegí el dibujo</h2>
+        <p class="hint">Elegí un tema y después el dibujo. Son trabajos reales hechos a mano, y también grabo tu propia idea o foto.</p>
+        <div class="cats" id="cats"></div>
+        <div class="options small" id="designs"></div>
+        <div class="own" id="ownBox" data-active="false">
+          <strong>¿Tenés tu propia idea o una foto?</strong>
+          <span class="hint" style="margin:0">Una cara, una mascota, un logo, el escudo de tu club… Subila acá para verla en la vista previa. La foto me la mandás después por WhatsApp. Con dibujo propio, desde $20.000 ($25.000 o $30.000 según el dibujo).</span>
+          <label class="file" for="ownFile">📷 Subir foto (opcional)</label>
+          <input type="file" id="ownFile" accept="image/*">
+          <label for="ownIdea" style="font-weight:600">O contame la idea:</label>
+          <textarea id="ownIdea" placeholder="Ej: la cara de mi viejo con el mate"></textarea>
+          <button type="button" class="btn" id="useOwn">Usar mi idea</button>
+        </div>
+      </section>
+
+      <!-- PASO 3 -->
+      <section class="panel" id="p2" hidden>
+        <h2>Nombre o frase</h2>
+        <p class="hint">Va sobre la línea de la canaleta, que se corta justo donde empieza la letra. Puede quedar vacío.</p>
+        <div class="field">
+          <label for="txt">Texto para grabar</label>
+          <input type="text" id="txt" maxlength="36" placeholder="Ej: Coco" autocomplete="off">
+        </div>
+        <div class="chips" id="chips"></div>
+        <div class="field" style="margin-top:18px">
+          <label for="txt2">Segunda frase (opcional)</label>
+          <input type="text" id="txt2" maxlength="30" placeholder="Ej: Te queremos" autocomplete="off">
+        </div>
+        <h3 class="sub">Elegí la letra</h3>
+        <div class="fonts" id="fonts"></div>
+      </section>
+
+      <!-- PASO 4 -->
+      <section class="panel" id="p3" hidden>
+        <h2>¿Cómo lo acomodamos?</h2>
+        <p class="hint">El texto lo acomodo para que combine. Si preferís otra cosa, me lo decís por WhatsApp.</p>
+        <div id="sizeWrap">
+          <h3 class="sub" style="margin-top:0">Tamaño del dibujo</h3>
+          <div class="sizes" id="sizes"></div>
+          <h3 class="sub">Ubicación</h3>
+        </div>
+        <div class="pos" id="pos"></div>
+      </section>
+
+      <div class="nav">
+        <button type="button" class="btn" id="back">← Volver</button>
+        <button type="button" class="btn primary" id="next" hidden>Siguiente →</button>
+      </div>
+    </div>
+
+    <!-- VISTA PREVIA -->
+    <aside class="preview-box" aria-live="polite">
+      <h3>TU TABLA</h3>
+      <div class="board-wrap" id="board">
+        <svg id="boardSvg" viewBox="0 0 400 250" aria-hidden="true"></svg>
+        <div class="burn art" id="art" hidden></div>
+        <div class="burn txt" id="txtOut" hidden></div>
+        <div class="burn txt" id="txtOut2" hidden></div>
+      </div>
+      <p class="disclaimer">Vista aproximada. El diseño final te lo mando para que lo apruebes antes de grabar.</p>
+      <ul class="summary" id="sum"></ul>
+      <div class="total"><span>Precio</span><b id="price">—</b></div>
+      <p class="disclaimer" id="priceNote" hidden></p>
+      <div class="send">
+        <a class="wa" id="wa" href="#" target="_blank" rel="noopener" aria-disabled="true">
+          <svg viewBox="0 0 32 32" fill="#fff" aria-hidden="true"><path d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.8 2 6.8L3 29l6.6-2c1.9 1 4.1 1.6 6.4 1.6 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.3c-2.1 0-4.1-.6-5.8-1.7l-.4-.3-3.9 1.2 1.2-3.8-.3-.4c-1.2-1.8-1.9-3.9-1.9-6.1C4.9 9.8 9.9 5 16 5s11.1 4.8 11.1 10.8S22.1 26.3 16 26.3zm6.1-8c-.3-.2-2-1-2.3-1.1-.3-.1-.5-.2-.8.2-.2.3-.9 1.1-1.1 1.3-.2.2-.4.3-.7.1-.3-.2-1.4-.5-2.7-1.7-1-.9-1.7-2-1.9-2.3-.2-.3 0-.5.2-.7l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.6l-1.1-2.6c-.3-.7-.6-.6-.8-.6h-.7c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.9s1.2 3.4 1.4 3.6c.2.2 2.4 3.7 5.9 5.1 2.9 1.1 3.5.9 4.1.9.6-.1 2-.8 2.3-1.6.3-.8.3-1.5.2-1.6-.1-.2-.3-.3-.6-.4z"/></svg>
+          Enviar mi pedido por WhatsApp
+        </a>
+        <button type="button" class="photo-btn" id="photoBtn">📷 Ver la foto de mi tabla</button>
+        <div class="copyrow">
+          <span>WhatsApp: <span class="num">379 558-2013</span></span>
+          <button type="button" id="copy">Copiar pedido</button>
+          <span id="copyMsg" role="status"></span>
+        </div>
+        <textarea id="msgFallback" readonly hidden aria-label="Texto del pedido"></textarea>
+      </div>
+    </aside>
+  </main>
+
+  <div class="mini-board" id="miniBoard" hidden aria-hidden="true"><div class="mb-in" id="mbIn"></div><small>Así va quedando tu tabla</small></div>
+  <div class="shot" id="shot" hidden role="dialog" aria-modal="true" aria-label="Foto de tu tabla">
+    <div class="card">
+      <strong id="shotTitle" hidden style="font-size:1.1rem">✅ ¡Pedido enviado! Ahora mandame la foto de tu tabla 👇</strong>
+      <img id="shotImg" alt="Foto de tu tabla armada">
+      <p id="shotHint">Mandámela por WhatsApp junto con tu pedido. <b>Mantené apretada la imagen</b> para guardarla o compartirla.</p>
+      <div class="row">
+        <button type="button" class="btn primary" id="shotShare" hidden>Compartir por WhatsApp</button>
+        <button type="button" class="btn" id="shotSave" hidden>Guardar imagen</button>
+        <button type="button" class="btn" id="shotClose">Cerrar</button>
+      </div>
+      <p id="shotMsg" role="status"></p>
+    </div>
+  </div>
+
+  <section class="mas" id="jarros">
+    <h2>También grabamos jarros, botellas y vasos</h2>
+    <p class="hint">Jarros y botellas térmicos de acero inoxidable, y vasos de vidrio. Te grabo tu nombre, el escudo de tu club o la frase que quieras. Antes de grabar te mando el diseño para que lo apruebes.</p>
+    <div class="prods" id="prods"></div>
+  </section>
+
+  <footer class="foot">
+    <div>Hecho a mano en Corrientes · Envíos a todo el país por Correo Argentino · En Corrientes, envío gratis dentro de las 4 avenidas</div>
+    <span class="ex-note">Tablas de pino de 40 × 25 cm y 24 mm de espesor · ¿Otra medida? <a href="https://wa.me/5493795582013?text=Hola%20Lo%20R%C3%BAstico%2C%20quiero%20consultar%20por%20una%20tabla%20de%20otra%20medida" target="_blank" rel="noopener" style="color:inherit;font-weight:700">Consultanos</a></span>
+    <div><button type="button" id="leoBtn" style="font:inherit;font-size:.75rem;background:none;border:0;color:var(--ink-soft);text-decoration:underline;cursor:pointer;margin-top:8px">Ver un pedido (para Leo)</button></div>
+  </footer>
+  <div class="shot" id="leoBox" hidden role="dialog" aria-modal="true" aria-label="Ver un pedido">
+    <div class="card">
+      <strong style="font-size:1.1rem">Ver un pedido que te llegó</strong>
+      <p>Copiá el mensaje del cliente en WhatsApp (mantené apretado → Copiar), pegalo acá y te armo la foto de su tabla.</p>
+      <textarea id="leoTxt" rows="8" style="width:100%;font:inherit;font-size:.9rem;border-radius:10px;border:1.5px solid var(--line);padding:8px" placeholder="¡Hola Leo! Armé mi tabla en el catálogo: …"></textarea>
+      <div class="row">
+        <button type="button" class="btn primary" id="leoGo">Ver la tabla</button>
+        <button type="button" class="btn" id="leoClose">Cerrar</button>
+      </div>
+      <p id="leoMsg" role="status"></p>
+    </div>
+  </div>
+</div>
+
+<script>
+(() => {
+  const WA = '5493795582013';
+  const fmt = n => n ? '$' + n.toLocaleString('es-AR') : 'A consultar';
+  // con dibujo propio el precio arranca en el de la tabla y puede subir según el dibujo ($25.000 o $30.000 en pino)
+  const priceText = m => S.design === 'propia' && m.price ? 'Desde ' + fmt(m.price) : fmt(m.price);
+
+  // ---- formas de tabla (vista previa) ----
+  // Canaleta como la hace Leo: arriba, costado derecho y abajo; del lado de los agujeros no va.
+  const G = (d, c) => `<path d="${d}" fill="none" stroke="${c || '#9c6b36'}" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" opacity=".7"/>`;
+  const H = 'fill="#3b2414"';   // agujeros
+  const shapes = {
+    // ---- modelos de los bocetos de Leo (diciembre 2026) ----
+    'l-tres': `<rect x="10" y="12" width="380" height="226" rx="12" fill="url(#wood)"/>
+      ${G('M34 112 V36 H368 V214 H70')}
+      <circle cx="34" cy="150" r="10" ${H}/><circle cx="34" cy="180" r="10" ${H}/><circle cx="34" cy="210" r="10" ${H}/>`,
+    'manija-esquina': `<path d="M76 12 H380 Q390 12 390 22 V228 Q390 238 380 238 H20 Q10 238 10 228 V78 Z" fill="url(#wood)"/>
+      ${G('M104 34 H368 V216 H34 V106 Z')}
+      <rect x="22" y="44" width="70" height="18" rx="9" transform="rotate(-45 57 53)" ${H}/>`,
+    'tres-cerrada': `<rect x="10" y="12" width="380" height="226" rx="12" fill="url(#wood)"/>
+      ${G('M66 32 H370 V218 H66 Z')}
+      <circle cx="36" cy="92" r="10" ${H}/><circle cx="36" cy="125" r="10" ${H}/><circle cx="36" cy="158" r="10" ${H}/>`,
+    'ovales-esquinas': `<rect x="10" y="12" width="380" height="226" rx="6" fill="url(#wood)"/>
+      ${G('M66 32 H368 V172 M32 84 V218 H334')}
+      <rect x="22" y="24" width="18" height="48" rx="9" ${H}/><rect x="360" y="180" width="18" height="48" rx="9" ${H}/>`,
+    'ovales-lados': `<rect x="10" y="12" width="380" height="226" rx="16" fill="url(#wood)"/>
+      ${G('M70 32 H330 M70 218 H330')}
+      <rect x="22" y="78" width="20" height="94" rx="10" ${H}/><rect x="358" y="78" width="20" height="94" rx="10" ${H}/>`,
+    octogonal: `<path d="M50 12 H350 L390 52 V198 L350 238 H50 L10 198 V52 Z" fill="url(#wood)"/>
+      ${G('M70 34 H330 M70 216 H330')}
+      <circle cx="38" cy="92" r="10" ${H}/><circle cx="38" cy="125" r="10" ${H}/><circle cx="38" cy="158" r="10" ${H}/>
+      <circle cx="362" cy="92" r="10" ${H}/><circle cx="362" cy="125" r="10" ${H}/><circle cx="362" cy="158" r="10" ${H}/>`,
+    'dos-agujeros': `<rect x="10" y="12" width="380" height="226" rx="4" fill="url(#wood)"/>
+      ${G('M70 32 H368 V218 H34 V104')}
+      <circle cx="36" cy="42" r="10" ${H}/><circle cx="36" cy="74" r="10" ${H}/>`,
+    'dos-esquinas': `<rect x="10" y="12" width="380" height="226" rx="10" fill="url(#wood)"/>
+      ${G('M34 150 V32 H320 M80 218 H368 V100')}
+      <circle cx="362" cy="40" r="10" ${H}/><circle cx="362" cy="70" r="10" ${H}/>
+      <circle cx="38" cy="180" r="10" ${H}/><circle cx="38" cy="210" r="10" ${H}/>`,
+    'paleta-curva': `<path d="M140 12 H380 Q390 12 390 22 V228 Q390 238 380 238 H48 C14 238 10 196 44 188 C74 181 104 168 92 140 C80 112 22 118 18 82 C14 46 62 34 84 56 C104 76 120 64 130 40 Q136 12 140 12 Z" fill="url(#wood)"/>
+      ${G('M160 32 H368 V218 H160 Z')}
+      <circle cx="48" cy="78" r="9" ${H}/>`,
+    'paleta-triangulo': `<path d="M146 12 H380 Q390 12 390 22 V228 Q390 238 380 238 H146 Q136 238 136 228 V158 Q128 142 108 146 L14 168 L46 126 L14 82 L108 104 Q128 108 136 92 V22 Q136 12 146 12 Z" fill="url(#wood)"/>
+      ${G('M162 32 H368 V218 H162 Z')}
+      <path d="M52 126 L98 114 L98 138 Z" ${H}/>`,
+    etiqueta: `<path d="M62 12 H390 V238 H10 V64 Z" fill="url(#wood)"/>
+      ${G('M80 36 H368 V214 H62')}
+      <circle cx="36" cy="92" r="10" fill="#3b2414"/><circle cx="36" cy="128" r="14" fill="#3b2414"/><circle cx="36" cy="168" r="10" fill="#3b2414"/>`,
+    clasica: `<rect x="10" y="12" width="380" height="226" rx="8" fill="url(#wood)"/>
+      ${G('M62 36 H368 V214 H62')}
+      <circle cx="34" cy="88" r="12" fill="#3b2414"/><circle cx="34" cy="125" r="12" fill="#3b2414"/><circle cx="34" cy="162" r="12" fill="#3b2414"/>`,
+    doble: `<path d="M48 22 H352 Q356 52 386 56 V194 Q356 198 352 228 H48 Q44 198 14 194 V56 Q44 52 48 22Z" fill="url(#wood)"/>
+      ${G('M66 36 H334 M66 214 H334')}
+      <circle cx="40" cy="92" r="10" fill="#3b2414"/><circle cx="40" cy="125" r="10" fill="#3b2414"/><circle cx="40" cy="158" r="10" fill="#3b2414"/>
+      <circle cx="360" cy="92" r="10" fill="#3b2414"/><circle cx="360" cy="125" r="10" fill="#3b2414"/><circle cx="360" cy="158" r="10" fill="#3b2414"/>`,
+    canaleta: `<rect x="10" y="20" width="380" height="210" rx="6" fill="url(#wood)"/>
+      ${G('M30 36 H370 V214 H30 Z')}`,
+    esquina: `<rect x="10" y="16" width="380" height="218" rx="14" fill="url(#wood)"/>
+      ${G('M84 36 H370 V214 H30 V76')}
+      <circle cx="44" cy="44" r="18" fill="#3b2414"/>`,
+    ranuras: `<path d="M40 14 H360 Q362 34 388 36 V214 Q362 216 360 236 H40 Q38 216 12 214 V36 Q38 34 40 14Z" fill="url(#wood)"/>
+      <rect x="28" y="80" width="16" height="90" rx="8" fill="#3b2414"/><rect x="356" y="80" width="16" height="90" rx="8" fill="#3b2414"/>
+      ${G('M70 36 H330 M70 214 H330')}`,
+    redonda: `<circle cx="200" cy="125" r="118" fill="url(#alga)"/>
+      <rect x="168" y="22" width="64" height="16" rx="8" fill="#3b2414"/>`,
+    lapacho: `<rect x="10" y="16" width="380" height="218" rx="8" fill="url(#lapa)"/>
+      ${G('M62 36 H368 V214 H62', '#4a1f0f')}
+      <circle cx="34" cy="88" r="12" fill="#2a160c"/><circle cx="34" cy="125" r="12" fill="#2a160c"/><circle cx="34" cy="162" r="12" fill="#2a160c"/>`
+  };
+  // Modelos que ya tienen foto real (img/foto-<id>.webp). Los demás muestran el dibujo de la forma.
+  const FOTOS = new Set(['clasica','etiqueta','manija-esquina','tres-cerrada','ovales-esquinas','ovales-lados','doble','dos-agujeros','dos-esquinas','paleta-curva','esquina']);
+  const models = [
+    { id:'clasica',  name:'Clásica asador',  wood:'Pino', size:'40 × 25 cm · 24 mm', price:20000, img:'img/modelo-clasica.jpg', tag:'La más pedida' },
+    { id:'etiqueta', name:'Etiqueta',        wood:'Pino', size:'40 × 25 cm · 24 mm', price:20000, img:null },
+    ...[
+      ['l-tres','Canaleta en L'], ['manija-esquina','Manija en la esquina'], ['tres-cerrada','Canaleta cerrada'],
+      ['ovales-esquinas','Ovales cruzados'], ['ovales-lados','Manijas a los lados'], ['octogonal','Octogonal'],
+      ['dos-agujeros','Dos agujeros'], ['dos-esquinas','Agujeros cruzados'],
+      ['paleta-curva','Paleta mango curvo'], ['paleta-triangulo','Paleta mango triángulo']
+    ].map(([id, name]) => ({ id, name, wood:'Pino', size:'40 × 25 cm · 24 mm', price:20000, img:null, tag:'Nuevo' })),
+    { id:'doble',    name:'Doble manija',    wood:'Pino', size:'40 × 25 cm · 24 mm', price:20000, img:'img/modelo-doble-manija.jpg' },
+    { id:'canaleta', name:'Canaleta lisa',   wood:'Pino', size:'40 × 25 cm · 24 mm', price:20000, img:'img/modelo-canaleta.jpg' },
+    { id:'esquina',  name:'Agujero de colgar', wood:'Pino', size:'40 × 25 cm · 24 mm', price:20000, img:'img/modelo-esquina.jpg' },
+    { id:'ranuras',  name:'Manijas ranura',  wood:'Pino', size:'40 × 25 cm · 24 mm', price:20000, img:'img/modelo-ranuras.jpg' },
+    { id:'redonda',  name:'Redonda',         wood:'Algarrobo', size:'medida a consultar', price:0, img:'img/modelo-redonda.jpg' },
+    { id:'lapacho',  name:'Premium',         wood:'Lapacho', size:'45 × 25 cm', price:35000, img:null, tag:'Nueva' }
+  ];
+  const categories = [
+    { id:'futbol',   name:'Escudos de fútbol', icon:'⚽' },
+    { id:'escudos-varios', name:'Clubes de Corrientes', icon:'🛡️' },
+    { id:'frases',   name:'Frases',            icon:'✍️' },
+    { id:'papa',     name:'Para papá',         icon:'👨' },
+    { id:'mama',     name:'Para mamá',         icon:'👩' },
+    { id:'musica',   name:'Música',            icon:'🎸' },
+    { id:'pescador', name:'Pescador',          icon:'🎣' },
+    { id:'solo',     name:'Solo texto',        icon:'Aa' }
+  ];
+  const designs = [
+    { id:'boca-juniors-estrellas', cat:'futbol', name:'Boca Juniors 1', ink:'img/tinta-boca-juniors-estrellas.png', img:'img/diseno-boca-juniors-estrellas.jpg' },
+    { id:'boca-juniors', cat:'futbol', name:'Boca Juniors 2',      ink:'img/tinta-boca-juniors.png', img:'img/diseno-boca-juniors.jpg' },
+    { id:'river-plate-circular', cat:'futbol', name:'River Plate 1', ink:'img/tinta-river-plate-circular.png', img:'img/diseno-river-plate-circular.jpg' },
+    { id:'river-plate', cat:'futbol', name:'River Plate 2',        ink:'img/tinta-river-plate.png', img:'img/diseno-river-plate.jpg' },
+    ...[
+      ['argentinos-juniors','Argentinos Juniors'], ['atletico-tucuman','Atlético Tucumán'],
+      ['banfield','Banfield'], ['barracas-central','Barracas Central'], ['belgrano','Belgrano'],
+      ['central-cordoba','Central Córdoba'], ['defensa-y-justicia','Defensa y Justicia'], ['deportivo-riestra','Deportivo Riestra'],
+      ['estudiantes-la-plata','Estudiantes de La Plata'], ['estudiantes-rio-cuarto','Estudiantes de Río Cuarto'],
+      ['gimnasia-la-plata','Gimnasia de La Plata'], ['gimnasia-mendoza','Gimnasia de Mendoza'], ['huracan','Huracán'],
+      ['independiente','Independiente'], ['independiente-rivadavia','Independiente Rivadavia'], ['instituto','Instituto'],
+      ['lanus','Lanús'], ['newells','Newell’s Old Boys'], ['platense','Platense'], ['racing','Racing Club'],
+      ['rosario-central','Rosario Central'], ['san-lorenzo','San Lorenzo'], ['sarmiento','Sarmiento'],
+      ['talleres','Talleres'], ['tigre','Tigre'], ['union','Unión'], ['velez','Vélez Sarsfield']
+    ].map(([id, name]) => ({ id, cat:'futbol', name, ink:`img/tinta-${id}.png`, img:`img/diseno-${id}.jpg` })),
+    { id:'acah-hockey-corrientes', cat:'escudos-varios', name:'ACAH Hockey Corrientes', ink:'img/tinta-acah-hockey-corrientes.png', img:'img/diseno-acah-hockey-corrientes.jpg' },
+    { id:'boca-unidos', cat:'futbol', name:'Boca Unidos', ink:'img/tinta-boca-unidos.png', img:'img/diseno-boca-unidos.jpg' },
+    { id:'sp', cat:'escudos-varios', name:'San Patricio', ink:'img/tinta-sp.png', img:'img/diseno-sp.jpg' },
+    { id:'san-martin-corrientes', cat:'escudos-varios', name:'San Martín de Corrientes', ink:'img/tinta-san-martin-corrientes.png', img:'img/diseno-san-martin-corrientes.jpg' },
+    { id:'mandiyu', cat:'futbol', name:'Club Deportivo Mandiyú', ink:'img/tinta-mandiyu.png', img:'img/diseno-mandiyu.jpg' },
+    { id:'arc', cat:'escudos-varios', name:'Aranduroga Rugby Club', ink:'img/tinta-arc.png', img:'img/diseno-arc.jpg' },
+    { id:'aplauso-asador', cat:'frases', name:'Un aplauso para el asador', ink:'img/tinta-aplauso-asador.png', img:'img/diseno-aplauso-asador.jpg' },
+    { id:'cien-parrillero', cat:'frases', name:'100% parrillero', ink:'img/tinta-cien-parrillero.png', img:'img/diseno-cien-parrillero.jpg' },
+    { id:'aqui-masterchef', cat:'frases', name:'Aquí el masterchef soy yo', ink:'img/tinta-aqui-masterchef.png', img:'img/diseno-aqui-masterchef.jpg' },
+    { id:'chef-cuchillos', cat:'frases', name:'Chef', ink:'img/tinta-chef-cuchillos.png', img:'img/diseno-chef-cuchillos.jpg' },
+    { id:'super-chef', cat:'frases', name:'Super chef', ink:'img/tinta-super-chef.png', img:'img/diseno-super-chef.jpg' },
+    { id:'master-chef', cat:'frases', name:'Master chef', ink:'img/tinta-master-chef.png', img:'img/diseno-master-chef.jpg' },
+    { id:'hoy-cocino-yo', cat:'frases', name:'Hoy cocino yo', ink:'img/tinta-hoy-cocino-yo.png', img:'img/diseno-hoy-cocino-yo.jpg' },
+    { id:'origen-casero', cat:'frases', name:'Origen casero, hecho con amor', ink:'img/tinta-origen-casero.png', img:'img/diseno-origen-casero.jpg' },
+    { id:'vino-sin-vino', cat:'frases', name:'El que vino sin vino se va por donde vino', ink:'img/tinta-vino-sin-vino.png', img:'img/diseno-vino-sin-vino.jpg' },
+    { id:'pescador-ola', cat:'pescador', name:'Pescador en la ola', ink:'img/tinta-pescador-ola.png', img:'img/diseno-pescador-ola.jpg' },
+    { id:'pez-salto', cat:'pescador', name:'Pez saltando', ink:'img/tinta-pez-salto.png', img:'img/diseno-pez-salto.jpg' },
+    { id:'pescador-tira', cat:'pescador', name:'Pescador tirando de la caña', ink:'img/tinta-pescador-tira.png', img:'img/diseno-pescador-tira.jpg' },
+    { id:'pez-cana', cat:'pescador', name:'Pez con caña', ink:'img/tinta-pez-cana.png', img:'img/diseno-pez-cana.jpg' },
+    { id:'pescador-sombrero', cat:'pescador', name:'Pescador con sombrero', ink:'img/tinta-pescador-sombrero.png', img:'img/diseno-pescador-sombrero.jpg' },
+    { id:'pescador-rio', cat:'pescador', name:'Pescador en el río', ink:'img/tinta-pescador-rio.png', img:'img/diseno-pescador-rio.jpg' },
+    { id:'rock-guitarra', cat:'musica', name:'Rock', ink:'img/tinta-rock-guitarra.png', img:'img/diseno-rock-guitarra.jpg' },
+    { id:'rock-cartel', cat:'musica', name:'Rock con guitarra', ink:'img/tinta-rock-cartel.png', img:'img/diseno-rock-cartel.jpg' },
+    { id:'guitarra-alas', cat:'musica', name:'Guitarra con alas', ink:'img/tinta-guitarra-alas.png', img:'img/diseno-guitarra-alas.jpg' },
+    { id:'rock-manos', cat:'musica', name:'Manos rockeras', ink:'img/tinta-rock-manos.png', img:'img/diseno-rock-manos.jpg' },
+    { id:'acordeon', cat:'musica', name:'Acordeón', ink:'img/tinta-acordeon.png', img:'img/diseno-acordeon.jpg' },
+    { id:'bandoneon', cat:'musica', name:'Bandoneón', ink:'img/tinta-bandoneon.png', img:'img/diseno-bandoneon.jpg' },
+    { id:'tango', cat:'musica', name:'Pareja de tango', ink:'img/tinta-tango.png', img:'img/diseno-tango.jpg' },
+    { id:'trompetista', cat:'musica', name:'Trompetista', ink:'img/tinta-trompetista.png', img:'img/diseno-trompetista.jpg' },
+    { id:'manos-guitarra', cat:'musica', name:'Manos en la guitarra', ink:'img/tinta-manos-guitarra.png', img:'img/diseno-manos-guitarra.jpg' },
+    { id:'clave-sol', cat:'musica', name:'Clave de sol', ink:'img/tinta-clave-sol.png', img:'img/diseno-clave-sol.jpg' },
+    { id:'aplauso-papa', cat:'papa', name:'Un aplauso para el asador, ¡mi papá!', ink:'img/tinta-aplauso-papa.png', img:'img/diseno-aplauso-papa.jpg' },
+    { id:'muelle-tres', cat:'papa', name:'Papá e hijos pescando en el muelle', ink:'img/tinta-muelle-tres.png', img:'img/diseno-muelle-tres.jpg' },
+    { id:'super-papa-escudo', cat:'papa', name:'Super papá (escudo)', ink:'img/tinta-super-papa-escudo.png', img:'img/diseno-super-papa-escudo.jpg' },
+    { id:'abrazo-papa-hija', cat:'papa', name:'Abrazo de papá e hija', ink:'img/tinta-abrazo-papa-hija.png', img:'img/diseno-abrazo-papa-hija.jpg' },
+    { id:'puno-llave', cat:'papa', name:'Puño con llave', ink:'img/tinta-puno-llave.png', img:'img/diseno-puno-llave.jpg' },
+    { id:'mejor-abuelo', cat:'papa', name:'Mejor abuelo del mundo', ink:'img/tinta-mejor-abuelo.png', img:'img/diseno-mejor-abuelo.jpg' },
+    { id:'te-amamos-papa', cat:'papa', name:'Te amamos papá, eres el mejor', ink:'img/tinta-te-amamos-papa.png', img:'img/diseno-te-amamos-papa.jpg' },
+    { id:'super-papa', cat:'papa', name:'Super papá', ink:'img/tinta-super-papa.png', img:'img/diseno-super-papa.jpg' },
+    { id:'muelle-papa-hija', cat:'papa', name:'Papá e hija pescando en el muelle', ink:'img/tinta-muelle-papa-hija.png', img:'img/diseno-muelle-papa-hija.jpg' },
+    { id:'moto-papa-hijo', cat:'papa', name:'Papá e hijo en moto', ink:'img/tinta-moto-papa-hijo.png', img:'img/diseno-moto-papa-hijo.jpg' },
+    { id:'gracias-siempre', cat:'papa', name:'Papá, gracias por estar siempre ahí para mí', ink:'img/tinta-gracias-siempre.png', img:'img/diseno-gracias-siempre.jpg' },
+    { id:'feliz-dia-pa', cat:'papa', name:'Feliz día, Pá', ink:'img/tinta-feliz-dia-pa.png', img:'img/diseno-feliz-dia-pa.jpg' },
+    { id:'todo-te-lo-debo', cat:'mama', name:'Todo lo que soy te lo debo a ti, mamá', ink:'img/tinta-todo-te-lo-debo.png', img:'img/diseno-todo-te-lo-debo.jpg' },
+    { id:'viva-la-madre', cat:'mama', name:'Viva la madre que me parió', ink:'img/tinta-viva-la-madre.png', img:'img/diseno-viva-la-madre.jpg' },
+    { id:'corazon-palabras-mama', cat:'mama', name:'Corazón de palabras: mamá', ink:'img/tinta-corazon-palabras-mama.png', img:'img/diseno-corazon-palabras-mama.jpg' },
+    { id:'corazon-flores-mama', cat:'mama', name:'Corazón de flores: Mamá', ink:'img/tinta-corazon-flores-mama.png', img:'img/diseno-corazon-flores-mama.jpg' },
+    { id:'mama-margaritas', cat:'mama', name:'Mamá con margaritas', ink:'img/tinta-mama-margaritas.png', img:'img/diseno-mama-margaritas.jpg' },
+    { id:'mama-letras-flores', cat:'mama', name:'MAMÁ en letras de flores', ink:'img/tinta-mama-letras-flores.png', img:'img/diseno-mama-letras-flores.jpg' },
+    { id:'mama-ramo', cat:'mama', name:'MAMÁ con ramo de flores', ink:'img/tinta-mama-ramo.png', img:'img/diseno-mama-ramo.jpg' },
+    { id:'mama-flores', cat:'mama', name:'mamá con flores silvestres', ink:'img/tinta-mama-flores.png', img:'img/diseno-mama-flores.jpg' },
+    { id:'mama-girasol', cat:'mama', name:'Mamá girasol', ink:'img/tinta-mama-girasol.png', img:'img/diseno-mama-girasol.jpg' },
+    { id:'ninguno',  cat:'solo',     name:'Sin dibujo, solo texto', ink:null, img:null }
+  ];
+  // Códigos fijos (no cambian aunque se agreguen cosas nuevas: lo nuevo lleva el número siguiente).
+  // T = tabla · ES = escudo 1ra División · EC = escudo Corrientes · FR = frase · PA = papá · MA = mamá · MU = música · PE = pescador
+  const CODES = {
+    clasica:'T01', etiqueta:'T02', 'l-tres':'T03', 'manija-esquina':'T04', 'tres-cerrada':'T05', 'ovales-esquinas':'T06',
+    'ovales-lados':'T07', octogonal:'T08', 'dos-agujeros':'T09', 'dos-esquinas':'T10', 'paleta-curva':'T11', 'paleta-triangulo':'T12',
+    doble:'T13', canaleta:'T14', esquina:'T15', ranuras:'T16', redonda:'T17', lapacho:'T18',
+    'argentinos-juniors':'ES01', 'atletico-tucuman':'ES02', banfield:'ES03', 'barracas-central':'ES04', belgrano:'ES05',
+    'boca-juniors-estrellas':'ES06', 'boca-juniors':'ES07', 'central-cordoba':'ES08', 'defensa-y-justicia':'ES09', 'deportivo-riestra':'ES10',
+    'estudiantes-la-plata':'ES11', 'estudiantes-rio-cuarto':'ES12', 'gimnasia-la-plata':'ES13', 'gimnasia-mendoza':'ES14', huracan:'ES15',
+    independiente:'ES16', 'independiente-rivadavia':'ES17', instituto:'ES18', lanus:'ES19', newells:'ES20', platense:'ES21', racing:'ES22',
+    'river-plate-circular':'ES23', 'river-plate':'ES24', 'rosario-central':'ES25', 'san-lorenzo':'ES26', sarmiento:'ES27', talleres:'ES28',
+    tigre:'ES29', union:'ES30', velez:'ES31',
+    'acah-hockey-corrientes':'EC01', arc:'EC02', 'boca-unidos':'EC03', mandiyu:'EC04', 'san-martin-corrientes':'EC05', sp:'EC06',
+    asador:'FR01', 'aplauso-asador':'FR02', 'cien-parrillero':'FR03', papa:'PA01', guitarra:'MU01', pescador:'PE01', bote:'PE02',
+    'paciencia-pescador':'PE03', 'al-rio-feliz':'PE04', 'lo-que-se-pesca':'PE05', 'loco-por-la-musica':'MU02', 'guitarreada':'MU03', 'chamame-fuego-amigos':'MU04', 'vida-suena-mejor':'MU05', 'mejor-asado-papa':'PA02', 'papa-maestro-parrilla':'PA03', 'superheroe-fuego':'PA04', 'mejor-papa-asador':'PA05', 'mama-reina':'MA01', 'recetas-mama':'MA02', 'hogar-mama':'MA03', 'aqui-masterchef':'FR04', 'chef-cuchillos':'FR05', 'super-chef':'FR06', 'master-chef':'FR07', 'hoy-cocino-yo':'FR08', 'origen-casero':'FR09', 'vino-sin-vino':'FR10', 'aplauso-papa':'PA06', 'muelle-tres':'PA07', 'super-papa-escudo':'PA08', 'abrazo-papa-hija':'PA09', 'puno-llave':'PA10', 'mejor-abuelo':'PA11', 'te-amamos-papa':'PA12', 'super-papa':'PA13', 'muelle-papa-hija':'PA14', 'moto-papa-hijo':'PA15', 'bote-papa-hijo':'PA16', 'pescador-ola':'PE06', 'pez-salto':'PE07', 'pescador-tira':'PE08', 'pez-cana':'PE09', 'pescador-sombrero':'PE10', 'pescador-rio':'PE11', 'gracias-siempre':'PA17', 'feliz-dia-pa':'PA18', 'pesca-muelle-papa':'PA19', 'rock-guitarra':'MU06', 'rock-cartel':'MU07', 'guitarra-alas':'MU08', 'rock-manos':'MU09', 'acordeon':'MU10', 'bandoneon':'MU11', 'abuelo-acordeon':'MU12', 'tango':'MU13', 'trompetista':'MU14', 'manos-guitarra':'MU15', 'clave-sol':'MU16', 'todo-te-lo-debo':'MA04', 'viva-la-madre':'MA05', 'corazon-palabras-mama':'MA06', 'corazon-flores-mama':'MA07', 'mama-margaritas':'MA08', 'mama-letras-flores':'MA09', 'mama-ramo':'MA10', 'mama-flores':'MA11', 'mama-girasol':'MA12'
+  };
+  // SIN STOCK: poné acá el código de lo que no hay (ej: ['T05', 'ES19']). Sale con cartelito y no se puede elegir.
+  const SIN_STOCK = [];
+  const code = id => CODES[id] || '';
+  const noStock = id => SIN_STOCK.includes(code(id));
+
+  // JARROS, BOTELLAS Y VASOS (sección de abajo). Para sacar uno sin stock, poné su código en SIN_STOCK (ej: 'J02').
+  const PRODUCTOS = [
+    { cod:'J01', img:'prod-jarro-negro', nom:'Jarro térmico cervecero', det:'Negro · 709 ml (0,7 litros)', precio:18000, pide:'el jarro térmico cervecero negro' },
+    { cod:'J02', img:'prod-jarro-azul', nom:'Jarro térmico cervecero', det:'Azul · 709 ml (0,7 litros)', precio:18000, pide:'el jarro térmico cervecero azul' },
+    { cod:'J03', img:'prod-jarro-blanco', nom:'Jarro térmico cervecero', det:'Blanco · 709 ml (0,7 litros)', precio:18000, pide:'el jarro térmico cervecero blanco' },
+    { cod:'B01', img:'prod-botella-bordo', nom:'Botella térmica con pico', det:'Bordó (granate) · 500 ml', precio:18000, pide:'la botella térmica bordó' },
+    { cod:'B02', img:'prod-botella-blanca', nom:'Botella térmica con manija', det:'Blanca · 650 ml · pico y manija', precio:24000, pide:'la botella térmica blanca con manija' },
+    { cod:'B03', img:'prod-botella-azul', nom:'Botella térmica con manija', det:'Azul · 650 ml · pico y manija', precio:24000, pide:'la botella térmica azul con manija' },
+    { cod:'V02', img:'prod-termico-gris', nom:'Vaso térmico cervecero', det:'Gris · 473 ml · tapa con destapador', precio:16000, pide:'el vaso térmico gris' },
+    { cod:'V03', img:'prod-termico-blanco', nom:'Vaso térmico cervecero', det:'Blanco · 473 ml · tapa con destapador', precio:16000, pide:'el vaso térmico blanco' },
+    { cod:'V01', img:'prod-vaso-boca', nom:'Vaso de vidrio grabado', det:'Trabajo real · escudo de Boca', precio:10000, pide:'un vaso de vidrio' },
+    { cod:'V01', img:'prod-vaso-river', nom:'Vaso de vidrio grabado', det:'Trabajo real · escudo de River', precio:10000, pide:'un vaso de vidrio' },
+    { cod:'V01', img:'prod-vaso-arc', nom:'Vaso de vidrio grabado', det:'Trabajo real · escudo de ARC', precio:10000, pide:'un vaso de vidrio' },
+  ];
+  function renderProductos() {
+    const waIcon = document.querySelector('#wa svg').outerHTML;
+    document.getElementById('prods').innerHTML = PRODUCTOS.map(p => {
+      const sin = SIN_STOCK.includes(p.cod);
+      const txt = `¡Hola Leo! Quiero ${p.pide} (${p.cod}) grabado, $${p.precio.toLocaleString('es-AR')}.\nLo quiero con: `;
+      return `<article class="prod${sin ? ' sin-stock' : ''}">
+        <div class="foto"><img src="img/${p.img}.webp" alt="${p.nom} ${p.det}" loading="lazy" width="640" height="800"><span class="gratis">GRABADO GRATIS</span></div>
+        <div class="info">
+          <span class="nom">${p.nom}</span>
+          <span class="det">${p.det}</span>
+          <span class="pr">$${p.precio.toLocaleString('es-AR')}</span>
+          <span class="cod">Código ${p.cod} · el grabado va de regalo</span>
+          ${sin ? '<span class="det"><b>Sin stock por ahora</b></span>'
+                : `<a class="pedir" href="https://wa.me/${WA}?text=${encodeURIComponent(txt)}" target="_blank" rel="noopener">${waIcon}Pedir este</a>`}
+        </div>
+      </article>`;
+    }).join('');
+  }
+  const stockTag = '<span class="nostock">Sin stock</span>';
+  const withCode = (id, name) => code(id) ? `${code(id)} · ${name}` : name;
+  // Lugares sobre la tabla, en % (x, y, ancho, alto). Los textos van sobre la línea de la canaleta y la cortan.
+  const SLOT = {
+    // como marcó Leo: el nombre va a la altura de la canaleta (la canaleta se corta donde está el nombre)
+    TL: { x:15, y:7.5,  w:42, h:12, align:'flex-start' },
+    TR: { x:44, y:7.5,  w:46, h:12, align:'flex-end' },
+    BL: { x:15, y:80.5, w:42, h:12, align:'flex-start' },
+    BR: { x:44, y:80.5, w:46, h:12, align:'flex-end' },
+    BC: { x:22, y:80.5, w:56, h:12, align:'center' },
+    TC: { x:22, y:7.5,  w:56, h:12, align:'center' }
+  };
+  const ART = {
+    C:   { x:30, y:31, w:40, h:38 },   // grande, al centro
+    sTR: { x:77, y:9,  w:16, h:25 },   // chico, metido en la punta de arriba (donde dobla la canaleta)
+    sBR: { x:77, y:66, w:16, h:25 },   // chico, metido en la punta de abajo
+    sTL: { x:13, y:9,  w:16, h:25 },   // chico, punta de arriba a la izquierda (al lado de los agujeros)
+    sBL: { x:13, y:66, w:16, h:25 }    // chico, punta de abajo a la izquierda
+  };
+  const sizes = [
+    { id:'chico',  name:'Chico, en una punta', hint:'El más pedido' },
+    { id:'grande', name:'Grande, en el centro', hint:'' }
+  ];
+  const positions = [
+    { id:'s-tr-tl', size:'chico', name:'Dibujo arriba a la derecha, nombre arriba a la izquierda', a:'sTR', t1:'TL', t2:'BC' },
+    { id:'s-tr-bl', size:'chico', name:'Dibujo arriba a la derecha, nombre abajo a la izquierda',  a:'sTR', t1:'BL', t2:'TL' },
+    { id:'s-br-tl', size:'chico', name:'Dibujo abajo a la derecha, nombre arriba a la izquierda',  a:'sBR', t1:'TL', t2:'BL' },
+    { id:'s-br-bl', size:'chico', name:'Dibujo abajo a la derecha, nombre abajo a la izquierda',   a:'sBR', t1:'BL', t2:'TL' },
+    { id:'s-bl-tr', size:'chico', name:'Dibujo abajo a la izquierda, nombre arriba a la derecha',  a:'sBL', t1:'TR', t2:'BR' },
+    { id:'s-tl-br', size:'chico', name:'Dibujo arriba a la izquierda, nombre abajo a la derecha',  a:'sTL', t1:'BR', t2:'TR' },
+    { id:'s-tl-tr', size:'chico', name:'Dibujo arriba a la izquierda, nombre arriba a la derecha', a:'sTL', t1:'TR', t2:'BC' },
+    { id:'s-bl-br', size:'chico', name:'Dibujo abajo a la izquierda, nombre abajo a la derecha',   a:'sBL', t1:'BR', t2:'TC' },
+    { id:'s-tr-bc', size:'chico', name:'Dibujo arriba a la derecha, nombre abajo al centro',       a:'sTR', t1:'BC', t2:'TL' },
+    { id:'s-br-tc', size:'chico', name:'Dibujo abajo a la derecha, nombre arriba al centro',       a:'sBR', t1:'TC', t2:'BL' },
+    { id:'s-tl-bc', size:'chico', name:'Dibujo arriba a la izquierda, nombre abajo al centro',     a:'sTL', t1:'BC', t2:'TR' },
+    { id:'s-bl-tc', size:'chico', name:'Dibujo abajo a la izquierda, nombre arriba al centro',     a:'sBL', t1:'TC', t2:'BR' },
+    { id:'c-br', size:'grande', name:'Dibujo al centro, nombre abajo a la derecha',   a:'C', t1:'BR', t2:'TL' },
+    { id:'c-tl', size:'grande', name:'Dibujo al centro, nombre arriba a la izquierda', a:'C', t1:'TL', t2:'BR' },
+    { id:'c-bl', size:'grande', name:'Dibujo al centro, nombre abajo a la izquierda',  a:'C', t1:'BL', t2:'TR' },
+    { id:'c-tr', size:'grande', name:'Dibujo al centro, nombre arriba a la derecha',   a:'C', t1:'TR', t2:'BL' },
+    { id:'c-bc', size:'grande', name:'Dibujo al centro, nombre abajo al centro',       a:'C', t1:'BC', t2:'TC' },
+    { id:'c-tc', size:'grande', name:'Dibujo al centro, nombre arriba al centro',      a:'C', t1:'TC', t2:'BC' }
+  ];
+  const fonts = [
+    { id:'cursiva',   name:'Cursiva',    family:"'Satisfy', cursive",          scale:1 },
+    { id:'elegante',  name:'Elegante',   family:"'Great Vibes', cursive",      scale:1.15 },
+    { id:'redonda',   name:'Redondeada', family:"'Pacifico', cursive",         scale:.85 },
+    { id:'campo',     name:'De campo',   family:"'Rye', serif",                scale:.8 },
+    { id:'moderna',   name:'Moderna',    family:"'Bebas Neue', sans-serif",    scale:1.05 },
+    { id:'clasica',   name:'Clásica',    family:"'Cinzel', serif",             scale:.8 },
+    { id:'mano',      name:'A mano',     family:"'Permanent Marker', cursive", scale:.85 }
+  ];
+  const ideas = ['Feliz día mi gran asador', 'El mejor papá del mundo', 'Familia García', 'Mi cocina, mis reglas', 'Feliz Navidad'];
+
+  const S = { step:0, cat:null, font:'cursiva', model:'clasica', design:'boca-juniors-estrellas', own:null, ownIdea:'', text:'Coco', text2:'', size:'chico', pos:'s-tr-tl' };
+  // si lo que arranca elegido no tiene stock, arranco con el primero que sí haya
+  if (noStock(S.model)) S.model = (models.find(m => !noStock(m.id)) || models[0]).id;
+  if (noStock(S.design)) S.design = (designs.find(d => d.img && !noStock(d.id)) || designs[0]).id;
+
+  const $ = id => document.getElementById(id);
+
+  // ---- render opciones ----
+  const woodSvg = id => `<svg viewBox="0 0 400 250">${defs}${shapes[id]}</svg>`;
+  const defs = `<defs>
+    <linearGradient id="wood" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="250"><stop offset="0" stop-color="#e8c48d"/><stop offset=".5" stop-color="#dcb176"/><stop offset="1" stop-color="#e6bf86"/></linearGradient>
+    <linearGradient id="alga" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="400" y2="250"><stop offset="0" stop-color="#c47a3e"/><stop offset=".5" stop-color="#a95e2b"/><stop offset="1" stop-color="#c27a40"/></linearGradient>
+    <linearGradient id="lapa" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="400" y2="0"><stop offset="0" stop-color="#9a4a2c"/><stop offset=".5" stop-color="#83391f"/><stop offset="1" stop-color="#9c4d2e"/></linearGradient>
+    <pattern id="grain" width="400" height="14" patternUnits="userSpaceOnUse"><path d="M0 7 Q100 3 200 7 T400 7" stroke="#8a5a2b" stroke-width="1" fill="none" opacity=".18"/></pattern>
+  </defs>`;
+
+  $('models').innerHTML = models.map(m => `
+    <button type="button" class="opt" data-model="${m.id}" aria-pressed="false"${noStock(m.id) ? ' disabled' : ''}>
+      ${noStock(m.id) ? stockTag : ''}
+      ${FOTOS.has(m.id)
+        ? `<div class="soon real"><img src="img/foto-${m.id}.webp" alt="Foto real de la tabla ${m.name}" loading="lazy"><span class="tag-real">Foto real</span></div>`
+        : `<div class="soon" role="img" aria-label="Forma de la tabla ${m.name}">${woodSvg(m.id)}</div>`}
+      <span class="body">
+        ${m.tag ? `<span class="tag">${m.tag}</span>` : ''}
+        <span class="code">${code(m.id)}</span>
+        <span class="name">${m.name}</span>
+        <span class="meta">${m.wood} · ${m.size}</span>
+        <span class="price">${fmt(m.price)}</span>
+      </span>
+    </button>`).join('');
+
+  function renderDesigns() {
+    const catsEl = $('cats');
+    if (!S.cat) {
+      // portada: una tarjeta con foto por categoría
+      catsEl.innerHTML = '';
+      $('designs').innerHTML = categories.map(c => {
+        const items = designs.filter(d => d.cat === c.id && d.img);
+        const cover = items[0];
+        const count = c.id === 'solo' ? 'Nombre o frase' : (items.length ? `${items.length} diseño${items.length > 1 ? 's' : ''}` : 'Próximamente');
+        return `<button type="button" class="opt catcard" data-cat="${c.id}">
+          ${cover ? `<img class="ph" src="${cover.img}" alt="" loading="lazy">`
+                  : `<div class="ph ph-icon" aria-hidden="true">${c.icon}</div>`}
+          <span class="body"><span class="name">${c.name}</span><span class="meta">${count}</span></span>
+        </button>`;
+      }).join('');
+      return;
+    }
+    const cat = categories.find(c => c.id === S.cat);
+    catsEl.innerHTML = `<button type="button" class="backcat" data-cat="">← Todas las categorías</button><strong class="catname">${cat.icon} ${cat.name}</strong>`;
+    const list = designs.filter(d => d.cat === S.cat);
+    if (S.cat === 'futbol' || S.cat === 'escudos-varios') list.sort((a, b) => a.name.localeCompare(b.name, 'es'));
+    const extra = (S.cat === 'futbol' || S.cat === 'escudos-varios') ? '<p class="hint" style="grid-column:1/-1;margin:4px 0 0">¿No está tu club? Elegí cualquiera y me decís cuál querés: grabo todos los escudos.</p>' : '';
+    $('designs').innerHTML = list.length ? list.map(d => `
+      <button type="button" class="opt" data-design="${d.id}" aria-pressed="${d.id === S.design}"${noStock(d.id) ? ' disabled' : ''}>
+        ${noStock(d.id) ? stockTag : ''}
+        ${d.img ? `<img class="ph" src="${d.img}" alt="${d.name}" loading="lazy">`
+                : `<div class="ph" style="display:grid;place-items:center;font-family:var(--font-burn);font-size:1.6rem;color:var(--ink)">Aa</div>`}
+        <span class="body">${code(d.id) ? `<span class="code">${code(d.id)}</span>` : ''}<span class="name">${d.name}</span></span>
+      </button>`).join('') + extra
+      : `<p class="hint" style="grid-column:1/-1">Pronto vas a ver acá los diseños de esta categoría. Mientras tanto, contame tu idea abajo y te la armo.</p>`;
+  }
+
+  $('chips').innerHTML = ideas.map(t => `<button type="button" class="chip">${t}</button>`).join('');
+  const pct = v => (v * 100).toFixed(1) + '%';
+  const miniBox = (b, tag, extra = '') => `<${tag} style="left:${b.x}%;top:${b.y}%;width:${b.w}%;height:${b.h}%;${extra}"></${tag}>`;
+  $('sizes').innerHTML = sizes.map(s => `
+    <button type="button" class="size" data-size="${s.id}" aria-pressed="false">
+      <span class="mini">${miniBox(s.id === 'chico' ? ART.sTR : ART.C, 'i')}</span>
+      <span><strong>${s.name}</strong>${s.hint ? `<small>${s.hint}</small>` : ''}</span>
+    </button>`).join('');
+  function renderPositions() {
+    $('pos').innerHTML = positions.filter(p => p.size === S.size).map(p => {
+      const t = SLOT[p.t1], a = ART[p.a];
+      const tb = { x: t.align === 'flex-end' ? t.x + t.w * .45 : t.x, y: t.y + 2, w: t.w * .55, h: 8 };
+      return `<button type="button" data-pos="${p.id}" aria-pressed="${p.id === S.pos}">
+        <span class="mini">${miniBox(a, 'i')}${miniBox(tb, 'b')}</span>${p.name}
+      </button>`;
+    }).join('');
+  }
+
+  // ---- eventos ----
+  document.addEventListener('click', e => {
+    if (e.target.closest('.opt:disabled')) return;   // sin stock: no se puede elegir
+    const m = e.target.closest('[data-model]'); if (m) { S.model = m.dataset.model; render(); goTo(1); return; }
+    const k = e.target.closest('[data-cat]'); if (k) { S.cat = k.dataset.cat || null; if (S.cat === 'solo') S.design = 'ninguno'; render(); $('p1').scrollIntoView({block:'start'}); return; }
+    const d = e.target.closest('[data-design]'); if (d) { S.design = d.dataset.design; render(); goTo(2); return; }
+    const f = e.target.closest('[data-font]'); if (f) { S.font = f.dataset.font; render(); goTo(S.design === 'ninguno' ? 'pedido' : 3); return; }
+    const z = e.target.closest('[data-size]'); if (z) { if (S.size !== z.dataset.size) { S.size = z.dataset.size; S.pos = positions.find(q => q.size === S.size).id; } render(); return; }
+    const p = e.target.closest('[data-pos]'); if (p) { S.pos = p.dataset.pos; render(); return; }   // acá no salta: el cliente mira cómo queda
+    const c = e.target.closest('.chip'); if (c) { S.text = c.textContent; $('txt').value = S.text; render(); return; }
+    const g = e.target.closest('[data-go]'); if (g) { S.step = +g.dataset.go; render(); scrollTop(); }
+  });
+  $('txt').value = S.text;
+  $('txt').addEventListener('input', e => { S.text = e.target.value; render(); });
+  $('txt2').value = S.text2;
+  $('txt2').addEventListener('input', e => { S.text2 = e.target.value; render(); });
+  $('ownFile').addEventListener('change', e => {
+    const f = e.target.files && e.target.files[0]; if (!f) return;
+    const r = new FileReader();
+    r.onload = () => { S.own = r.result; S.design = 'propia'; render(); };
+    r.readAsDataURL(f);
+  });
+  $('ownIdea').addEventListener('input', e => { S.ownIdea = e.target.value; if (S.design === 'propia') render(); });
+  $('useOwn').addEventListener('click', () => { S.design = 'propia'; render(); goTo(2); });
+  // pasa solo al siguiente paso (con una pausita para que se vea lo que tocó)
+  let goTimer = null;
+  function goTo(step) {
+    clearTimeout(goTimer);
+    goTimer = setTimeout(() => {
+      if (step === 'pedido') {
+        const box = document.querySelector('.preview-box');
+        box.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
+        return;
+      }
+      S.step = step; render(); scrollTop();
+    }, 350);
+  }
+  $('next').addEventListener('click', () => { if (S.step < 3) { S.step++; render(); scrollTop(); } else { document.querySelector('.preview-box').scrollIntoView({behavior:'smooth', block:'start'}); } });
+  $('back').addEventListener('click', () => { if (S.step > 0) { S.step--; render(); scrollTop(); } });
+  function scrollTop() { $('steps').scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block:'start'}); }
+
+  $('copy').addEventListener('click', () => {
+    const msg = message();
+    const done = ok => { $('copyMsg').textContent = ok ? 'Pedido copiado' : 'Copialo de acá abajo'; $('msgFallback').hidden = ok; if (!ok) { $('msgFallback').value = msg; $('msgFallback').select(); } };
+    try { navigator.clipboard.writeText(msg).then(() => done(true), () => done(false)); } catch (_) { done(false); }
+  });
+
+  // ---- lógica ----
+  const model = () => models.find(m => m.id === S.model);
+  const design = () => S.design === 'propia' ? { id:'propia', name:'Mi idea / foto' } : designs.find(d => d.id === S.design);
+  const posName = () => positions.find(p => p.id === S.pos).name;
+  const font = () => fonts.find(f => f.id === S.font);
+  function renderFonts() {
+    const sample = esc(S.text.trim() || 'Tu nombre');
+    $('fonts').innerHTML = fonts.map(f => `
+      <button type="button" class="font" data-font="${f.id}" aria-pressed="${f.id === S.font}">
+        <span class="sample" style="font-family:${f.family};font-size:${1.6 * f.scale}rem">${sample}</span>
+        <span class="fname">${f.name}</span>
+      </button>`).join('');
+  }
+
+  function layout() {
+    const hasArt = S.design !== 'ninguno', p = positions.find(q => q.id === S.pos);
+    let art = hasArt ? { ...ART[p.a] } : null;
+    let t1 = { ...SLOT[p.t1] }, t2 = { ...SLOT[p.t2] };
+    if (!hasArt) { t1 = { x:15, y:40, w:72, h:18, align:'center' }; t2 = { ...SLOT.BR }; }
+    if (S.model === 'redonda') {
+      // en la redonda no hay canaleta: textos centrados arriba y abajo
+      const top = { x:28, y:17, w:44, h:12, align:'center' }, bot = { x:28, y:71, w:44, h:12, align:'center' };
+      if (art) art = S.size === 'chico' ? { x:41, y:33, w:18, h:30 } : { x:33, y:31, w:34, h:38 };
+      const t1Top = p.t1.startsWith('T');
+      t1 = hasArt ? (t1Top ? top : bot) : { x:22, y:42, w:56, h:16, align:'center' };
+      t2 = hasArt ? (t1Top ? bot : top) : bot;
+    }
+    // cada forma tiene esquinas ocupadas (manijas, agujeros, esquina cortada): el texto no se mete ahí
+    const LIM = {
+      'manija-esquina':  { TL: 28, sTL: 27 },
+      'etiqueta':        { TL: 19, sTL: 17 },
+      'dos-esquinas':    { TR: 84, BL: 16, sTR: 64, sBL: 15 },
+      'octogonal':       { TR: 86, BR: 86, TL: 16, BL: 16, sTL: 15, sBL: 15, sTR: 69, sBR: 69 },
+      'ovales-esquinas': { BR: 86, TL: 13, sBR: 66 },
+      'doble':           { TR: 86, BR: 86, sTL: 15, sBL: 15, sTR: 69, sBR: 69 },
+      'ranuras':         { TL: 20, BL: 20, TR: 80, BR: 80, sTR: 62, sBR: 62, sTL: 20, sBL: 20 },
+      'ovales-lados':    { TL: 17, BL: 17, TR: 83, BR: 83, sTR: 64, sBR: 64, sTL: 18, sBL: 18 },
+      'esquina':         { TL: 22, sTL: 20 }
+    }[S.model] || {};
+    const clampT = (b, slot) => {
+      if (!b || !slot) return b;
+      const lim = LIM[slot]; if (lim == null) return b;
+      if (slot.endsWith('L')) { const end = b.x + b.w; const x = Math.max(b.x, lim); return { ...b, x, w: end - x }; }
+      if (slot.endsWith('R')) { const end = Math.min(b.x + b.w, lim); return { ...b, w: end - b.x }; }
+      return b;
+    };
+    // le doy al texto todo el ancho libre de su fila (hasta el escudo o hasta el otro texto), así las frases largas entran
+    const widen = (b, slot, other, otherSlot) => {
+      if (!b || !slot || slot === 'BC') return b;
+      const rowTop = slot.startsWith('T');
+      let lo = 13, hi = 90;
+      if (art && (art.y < b.y + b.h && art.y + art.h > b.y)) { if (art.x > 50) hi = art.x - 1.5; else lo = art.x + art.w + 1.5; }
+      if (other && otherSlot && otherSlot[0] === slot[0]) { if (slot.endsWith('L')) hi = Math.min(hi, 55); else lo = Math.max(lo, 45); }
+      return { ...b, x: lo, w: hi - lo };
+    };
+    if (hasArt && S.model !== 'redonda') {
+      const t1o = t1, t2o = t2;
+      t1 = widen(t1o, p.t1, S.text2.trim() ? t2o : null, p.t2);
+      t2 = widen(t2o, p.t2, S.text.trim() ? t1o : null, p.t1);
+      t1 = clampT(t1, p.t1); t2 = clampT(t2, p.t2);
+    }
+    if (art && LIM[p.a] != null) art = { ...art, x: LIM[p.a] };
+    // tablas tipo paleta: todo se acomoda en la parte de la tabla (sin el mango)
+    const span = { 'paleta-curva':[38, 100], 'paleta-triangulo':[38, 100] }[S.model];
+    if (span) {
+      const [x0, x1] = span, k = (x1 - x0) / 100;
+      const fit = b => b && ({ ...b, x: x0 + b.x * k, w: b.w * k });
+      art = fit(art); t1 = fit(t1); t2 = fit(t2);
+    }
+    return { art, t1: S.text.trim() ? t1 : null, t2: S.text2.trim() ? t2 : null };
+  }
+
+  function place(el, b) {
+    el.style.left = b.x + '%'; el.style.top = b.y + '%'; el.style.width = b.w + '%'; el.style.height = b.h + '%';
+    el.style.maxWidth = 'none'; el.style.maxHeight = 'none';
+    el.style.display = 'flex'; el.style.alignItems = 'center'; el.style.justifyContent = b.align || 'center';
+  }
+
+  function message() {
+    const m = model(), d = design();
+    const lines = [
+      '¡Hola Leo! Armé mi tabla en el catálogo:',
+      `• Tabla: ${withCode(m.id, m.name)} (${m.wood}, ${m.size})`,
+      `• Dibujo: ${withCode(d.id, d.name)}${S.design !== 'ninguno' ? ' – ' + (S.size === 'chico' ? 'chico, en la punta' : 'grande, al centro') + ' – ' + posName() : ''}`,
+    ];
+    if (S.design === 'propia' && S.ownIdea.trim()) lines.push(`• Mi idea: ${S.ownIdea.trim()}`);
+    lines.push(`• Texto: ${S.text.trim() ? '"' + S.text.trim() + '" (letra ' + font().name + ')' : 'sin texto'}`);
+    if (S.text2.trim()) lines.push(`• Segunda frase: "${S.text2.trim()}"`);
+    lines.push(`• Precio: ${priceText(m)}${S.design === 'propia' && m.price ? ' (según el dibujo)' : ''}`);
+    if (S.design === 'propia') lines.push('Te mando la foto de mi idea por acá 👇');
+    lines.push('¿Me confirmás?');
+    lines.push('', `👀 Ver mi tabla: ${linkTabla()}`);
+    return lines.join('\n');
+  }
+  // Link que vuelve a armar la tabla tal cual la eligió el cliente (Leo lo toca en WhatsApp y ve la foto).
+  // WhatsApp no deja adjuntar la foto desde un link, así que viaja el diseño dentro del link.
+  const SITIO = 'https://lorustico.com.ar/catalogo.html';
+  function linkTabla() {
+    const enWeb = /^https?:$/.test(location.protocol) && !/claude/.test(location.hostname);
+    const base = enWeb ? location.href.split('#')[0] : SITIO;
+    const datos = { m: S.model, d: S.design, z: S.size, p: S.pos, f: S.font, t: S.text.trim(), t2: S.text2.trim() };
+    const b64 = btoa(unescape(encodeURIComponent(JSON.stringify(datos)))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+    return `${base}#tabla=${b64}`;
+  }
+  function leerLinkTabla(hash) {
+    if (!hash.startsWith('tabla=')) return false;
+    try {
+      let b64 = hash.slice(6).replace(/-/g, '+').replace(/_/g, '/');
+      while (b64.length % 4) b64 += '=';
+      const x = JSON.parse(decodeURIComponent(escape(atob(b64))));
+      if (models.some(m => m.id === x.m)) S.model = x.m;
+      if (x.d === 'ninguno' || x.d === 'propia' || designs.some(d => d.id === x.d)) S.design = x.d;
+      if (x.z === 'chico' || x.z === 'grande') S.size = x.z;
+      const pos = positions.find(q => q.id === x.p && q.size === S.size) || positions.find(q => q.size === S.size);
+      if (pos) S.pos = pos.id;
+      if (fonts.some(f => f.id === x.f)) S.font = x.f;
+      S.text = x.t || ''; S.text2 = x.t2 || '';
+      $('txt') && ($('txt').value = S.text); $('txt2') && ($('txt2').value = S.text2);
+      S.step = 3;
+      return true;
+    } catch (_) { return false; }
+  }
+
+  function render() {
+    // pasos
+    [...document.querySelectorAll('#steps button')].forEach((b, i) => {
+      b.toggleAttribute('aria-current', false);
+      if (i === S.step) b.setAttribute('aria-current', 'step');
+      b.classList.toggle('done', i < S.step);
+    });
+    for (let i = 0; i < 4; i++) $('p' + i).hidden = i !== S.step;
+    $('back').hidden = S.step === 0;
+    // sin botón "Siguiente": solo aparece en el paso del texto (ahí el cliente escribe y puede no tocar ninguna letra)
+    $('next').hidden = S.step < 2;
+    $('next').textContent = S.step === 2 ? 'Listo, seguir →' : 'Ver mi pedido ↓';
+    document.querySelector('main.grid').dataset.step = S.step;
+
+    document.querySelectorAll('[data-model]').forEach(b => b.setAttribute('aria-pressed', b.dataset.model === S.model));
+    renderDesigns();
+    document.querySelectorAll('[data-size]').forEach(b => b.setAttribute('aria-pressed', b.dataset.size === S.size));
+    renderPositions();
+    $('sizeWrap').hidden = S.design === 'ninguno';
+    $('ownBox').dataset.active = S.design === 'propia';
+    $('pos').closest('section').querySelector('.hint').textContent = S.design === 'ninguno'
+      ? 'Elegiste solo texto: va centrado en la tabla.' : 'Elegí dónde va el dibujo y dónde el nombre. La canaleta se corta donde va el grabado, así no lo toca.';
+
+    // tabla
+    $('boardSvg').innerHTML = defs + shapes[S.model] + (S.model !== 'redonda' ? '' : '') ;
+    const { art, t1, t2 } = layout();
+    const artEl = $('art');
+    if (art) {
+      artEl.hidden = false; place(artEl, art);
+      if (S.design === 'propia') {
+        artEl.className = 'burn ownph';
+        artEl.innerHTML = S.own ? `<img src="${S.own}" alt="Tu foto">` : 'Tu idea va acá';
+      } else {
+        artEl.className = 'burn art';
+        artEl.innerHTML = `<img src="${design().ink}" alt="${design().name}">`;
+      }
+      const im = artEl.querySelector('img'); if (im && !im.complete) im.addEventListener('load', cutGroove, { once:true });
+    } else { artEl.hidden = true; }
+    renderFonts();
+    [[$('txtOut'), t1, S.text, 1], [$('txtOut2'), t2, S.text2, .8]].forEach(([el, box, val, k]) => {
+      if (!box) { el.hidden = true; return; }
+      el.hidden = false; place(el, box); el.textContent = val.trim();
+      el.style.fontFamily = font().family; el.dataset.scale = font().scale * k; fitText(el);
+    });
+    cutGroove();
+
+    // resumen
+    const m = model(), d = design();
+    $('sum').innerHTML = `
+      <li><span>Tabla</span><span>${withCode(m.id, m.name)} · ${m.wood}</span></li>
+      <li><span>Dibujo</span><span>${withCode(d.id, d.name)}</span></li>
+      ${S.design !== 'ninguno' ? `<li><span>Tamaño</span><span>${S.size === 'chico' ? 'Chico, en la punta' : 'Grande, al centro'}</span></li><li><span>Ubicación</span><span>${posName()}</span></li>` : ''}
+      <li><span>Texto</span><span>${S.text.trim() ? esc(S.text.trim()) : '—'}</span></li>
+      ${S.text2.trim() ? `<li><span>Segunda frase</span><span>${esc(S.text2.trim())}</span></li>` : ''}
+      ${S.text.trim() ? `<li><span>Letra</span><span>${font().name}</span></li>` : ''}`;
+    $('price').textContent = priceText(m);
+    $('priceNote').hidden = !(S.design === 'propia' && m.price);
+    $('priceNote').textContent = m.wood === 'Pino'
+      ? 'Con tu propio dibujo puede quedar en $25.000 o $30.000, según lo que lleve. Te confirmo el precio por WhatsApp.'
+      : 'Con tu propio dibujo el precio puede variar según lo que lleve. Te lo confirmo por WhatsApp.';
+    const wa = $('wa');
+    wa.href = `https://wa.me/${WA}?text=${encodeURIComponent(message())}`;
+    wa.setAttribute('aria-disabled', 'false');
+  }
+  // La canaleta no pasa por el grabado: tapo la canaleta donde está el dibujo y el texto, y vuelvo a dibujar los agujeros.
+  function cutGroove() {
+    const board = $('board').getBoundingClientRect();
+    if (!board.width) return;
+    const fill = { redonda:'url(#alga)', lapacho:'url(#lapa)' }[S.model] || 'url(#wood)';   // se renombra abajo con own()
+    // Como trabaja Leo: el texto y el escudo chico van adentro, y la canaleta se corta a la altura de ellos
+    // (desde el borde de la tabla hasta el texto), así no los toca.
+    const pad = 8, sx = 400 / board.width, sy = 250 / board.height;
+    const boxes = [];
+    const toBox = r => ({ x1: (r.left - board.left) * sx - pad, y1: (r.top - board.top) * sy - pad,
+                          x2: (r.right - board.left) * sx + pad, y2: (r.bottom - board.top) * sy + pad });
+    const artEl = $('art');
+    if (!artEl.hidden) {
+      const t = artEl.querySelector('img') || artEl, r = t.getBoundingClientRect();
+      if (r.width && r.height) {
+        const b = toBox(r);
+        if (S.size === 'chico' && S.design !== 'ninguno') {     // escudo en la punta: corto la canaleta de arriba/abajo y la del costado
+          if ((b.y1 + b.y2) / 2 < 125) b.y1 = 0; else b.y2 = 250;
+          if ((b.x1 + b.x2) / 2 > 200) b.x2 = 400; else b.x1 = 0;
+        }
+        boxes.push(b);
+      }
+    }
+    [$('txtOut'), $('txtOut2')].forEach(el => {
+      if (el.hidden || !el.firstChild) return;
+      const rg = document.createRange(); rg.selectNodeContents(el);
+      const r = rg.getBoundingClientRect(); if (!r.width) return;
+      const b = toBox(r);
+      if ((b.y1 + b.y2) / 2 < 125) b.y1 = 0; else b.y2 = 250;   // corto la canaleta entre el texto y el borde
+      boxes.push(b);
+    });
+    const masks = boxes.map(b =>
+      `<rect x="${b.x1}" y="${b.y1}" width="${b.x2 - b.x1}" height="${b.y2 - b.y1}" rx="6" fill="${fill}"/>`).join('');
+    const holes = (shapes[S.model].match(/<(circle|rect|path)[^>]*fill="#(3b2414|2a160c)"[^>]*\/>/g) || []).join('');
+    const outline = (shapes[S.model].match(/^\s*<(path|rect|circle)[^>]*\/>/) || [''])[0];
+    const clip = `<clipPath id="bd">${outline}</clipPath>`;
+    // ids propios para la vista previa: si no, el navegador usa los degradados de las tarjetas ocultas y la tabla queda sin color
+    const own = s => s.replace(/id="(wood|alga|lapa|grain)"/g, 'id="pv-$1"').replace(/url\(#(wood|alga|lapa|grain)\)/g, 'url(#pv-$1)');
+    $('boardSvg').innerHTML = own(defs + clip + shapes[S.model] + `<g clip-path="url(#bd)">${masks}</g>` + holes);
+    updateMini();
+    preparePhoto();
+  }
+  window.addEventListener('resize', cutGroove);
+
+  // ---- Tablita fija arriba en el paso de ubicación (celular): se ve aunque bajes a mirar las opciones ----
+  let boardVisible = true;
+  function updateMini() {
+    const mb = $('miniBoard'), show = S.step === 3 && innerWidth < 900 && !boardVisible;
+    mb.hidden = !show;
+    if (!show) return;
+    const src = $('board'), w = src.offsetWidth, h = src.offsetHeight;
+    if (!w) return;
+    const target = Math.min(innerWidth * 0.62, 300), k = target / w;
+    const c = src.cloneNode(true);
+    c.removeAttribute('id'); c.querySelectorAll('[id]').forEach(n => n.removeAttribute('id'));   // usa los degradados de la tabla original
+    c.style.width = w + 'px'; c.style.height = h + 'px'; c.style.transform = `scale(${k})`;
+    const box = $('mbIn'); box.style.width = target + 'px'; box.style.height = h * k + 'px';
+    box.replaceChildren(c);
+  }
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(es => { boardVisible = es[0].isIntersecting; updateMini(); }, { threshold: 0.35 }).observe($('board'));
+  }
+
+  // ---- Foto de la tabla armada (para mandar por WhatsApp) ----
+  const loadImg = src => new Promise((ok, bad) => { const i = new Image(); i.onload = () => ok(i); i.onerror = bad; i.src = src; });
+  async function boardPhoto() {
+    const board = $('board'), br = board.getBoundingClientRect();
+    const W = 1200, H = 750, k = W / br.width, FOOT = 150;
+    const cv = document.createElement('canvas'); cv.width = W; cv.height = H + FOOT;
+    const ctx = cv.getContext('2d');
+    ctx.fillStyle = '#f4e8d4'; ctx.fillRect(0, 0, W, H + FOOT);
+    // tabla (con la canaleta cortada)
+    let svg = $('boardSvg').outerHTML;
+    if (!/xmlns=/.test(svg)) svg = svg.replace('<svg', '<svg xmlns="http://www.w3.org/2000/svg"');
+    svg = svg.replace('<svg', `<svg width="${W}" height="${H}"`);
+    const url = URL.createObjectURL(new Blob([svg], { type: 'image/svg+xml' }));
+    try { ctx.drawImage(await loadImg(url), 0, 0, W, H); } finally { URL.revokeObjectURL(url); }
+    const R = r => ({ x: (r.left - br.left) * k, y: (r.top - br.top) * k, w: r.width * k, h: r.height * k });
+    ctx.globalCompositeOperation = 'multiply';
+    // dibujo
+    const artEl = $('art');
+    if (!artEl.hidden) {
+      const im = artEl.querySelector('img');
+      if (im && im.naturalWidth) {
+        const r = R(im.getBoundingClientRect());
+        if (S.design === 'propia') ctx.filter = 'grayscale(1) contrast(1.4)';
+        ctx.drawImage(im, r.x, r.y, r.w, r.h); ctx.filter = 'none';
+      } else if (S.design === 'propia') {
+        const r = R(artEl.getBoundingClientRect());
+        ctx.setLineDash([12, 8]); ctx.lineWidth = 4; ctx.strokeStyle = '#3a1d0b'; ctx.strokeRect(r.x, r.y, r.w, r.h); ctx.setLineDash([]);
+        ctx.fillStyle = '#3a1d0b'; ctx.font = `600 ${r.h / 8}px Lora, serif`; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+        ctx.fillText('Tu idea va acá', r.x + r.w / 2, r.y + r.h / 2);
+      }
+    }
+    // textos, con la misma letra y tamaño
+    [$('txtOut'), $('txtOut2')].forEach(el => {
+      if (el.hidden || !el.firstChild) return;
+      const rg = document.createRange(); rg.selectNodeContents(el);
+      const r = R(rg.getBoundingClientRect()), cs = getComputedStyle(el);
+      const fam = cs.fontFamily, px = parseFloat(cs.fontSize) * k;
+      ctx.font = `${cs.fontWeight} ${px}px ${fam}`; ctx.fillStyle = 'rgba(58,29,11,.92)';
+      ctx.textAlign = 'center'; ctx.textBaseline = 'alphabetic';
+      const m = ctx.measureText(el.textContent);
+      const asc = m.fontBoundingBoxAscent || px * .8, des = m.fontBoundingBoxDescent || px * .2;
+      ctx.fillText(el.textContent, r.x + r.w / 2, r.y + (r.h - (asc + des)) / 2 + asc);
+    });
+    ctx.globalCompositeOperation = 'source-over';
+    // pie con los códigos, para que Leo sepa cuál es
+    const m = model(), d = design();
+    ctx.fillStyle = '#3a1d0b'; ctx.fillRect(0, H, W, FOOT);
+    ctx.fillStyle = '#fff'; ctx.textAlign = 'left'; ctx.textBaseline = 'middle';
+    ctx.font = '700 40px Lora, serif';
+    ctx.fillText(`${withCode(m.id, m.name)}  +  ${withCode(d.id, d.name)}`, 40, H + 50, W - 80);
+    ctx.font = '400 30px Lora, serif'; ctx.fillStyle = '#f0d9b5';
+    const info = [S.design !== 'ninguno' ? (S.size === 'chico' ? 'Dibujo chico' : 'Dibujo grande') + ' · ' + posName() : '',
+                  S.text.trim() ? 'Letra ' + font().name : ''].filter(Boolean).join(' · ');
+    ctx.fillText(info, 40, H + 105, W - 80);
+    return new Promise(ok => cv.toBlob(ok, 'image/png'));
+  }
+  let shotBlob = null, shotUrl = null;
+  $('photoBtn').addEventListener('click', () => openShot(false));
+  // Un solo toque: en el celular el botón verde comparte la FOTO + el PEDIDO juntos a WhatsApp.
+  // Dejo la foto lista de antemano para que el toque abra WhatsApp al instante.
+  let readyFile = null, prepTimer = null, shareBroken = false;
+  const canShareFiles = () => { try { return !!(navigator.canShare && navigator.canShare({ files: [new File([new Blob(['x'], { type: 'image/png' })], 'x.png', { type: 'image/png' })] })); } catch (_) { return false; } };
+  function preparePhoto() {
+    clearTimeout(prepTimer);
+    readyFile = null;
+    if (shareBroken || !canShareFiles()) return;
+    prepTimer = setTimeout(async () => {
+      try { const b = await boardPhoto(); if (b) readyFile = new File([b], 'mi-tabla-lo-rustico.png', { type: 'image/png' }); } catch (_) {}
+    }, 500);
+  }
+  $('wa').addEventListener('click', e => {
+    if (shareBroken || !readyFile) return;              // computadora o sin foto lista: va directo al chat con el texto
+    e.preventDefault();
+    navigator.share({ files: [readyFile], text: message() }).catch(err => {
+      if (err && err.name === 'AbortError') return;      // el cliente cerró el menú: no pasa nada
+      shareBroken = true;                                 // este celular no deja compartir desde acá: uso el chat directo
+      $('shot').hidden = false; $('shotTitle').hidden = true; $('shotImg').hidden = true;
+      $('shotShare').hidden = true; $('shotSave').hidden = true;
+      $('shotHint').innerHTML = `<a class="wa" href="${$('wa').href}" target="_blank" rel="noopener">Abrir WhatsApp y mandar el pedido</a>`;
+    });
+  });
+  async function openShot(afterOrder) {
+    $('shotMsg').textContent = '';
+    $('shotTitle').hidden = !afterOrder;
+    $('shotHint').innerHTML = afterOrder
+      ? 'Tocá <b>Compartir por WhatsApp</b> y elegí el chat de <b>Lo Rústico</b>. Así veo exactamente cómo la armaste.'
+      : 'Mandámela por WhatsApp junto con tu pedido. <b>Mantené apretada la imagen</b> para guardarla o compartirla.';
+    try { shotBlob = await boardPhoto(); } catch (e) { shotBlob = null; }
+    if (!shotBlob) { $('shotMsg').textContent = 'No se pudo armar la foto. Mandame el pedido igual, que con los códigos ya sé cuál es.'; }
+    if (shotUrl) URL.revokeObjectURL(shotUrl);
+    shotUrl = shotBlob ? URL.createObjectURL(shotBlob) : null;
+    $('shotImg').hidden = !shotUrl; if (shotUrl) $('shotImg').src = shotUrl;
+    const file = shotBlob && new File([shotBlob], 'mi-tabla-lo-rustico.png', { type: 'image/png' });
+    $('shotShare').hidden = !(file && navigator.canShare && navigator.canShare({ files: [file] }));
+    $('shot').hidden = false;
+    if (afterOrder && $('shotShare').hidden) $('shotHint').innerHTML = '<b>Mantené apretada la imagen</b>, guardala y mandámela al chat de <b>Lo Rústico</b>. Así veo exactamente cómo la armaste.';
+    const dl = await claudeDownloads();
+    $('shotSave').hidden = !(dl && shotBlob);
+  }
+  let dlPromise = null;
+  const claudeDownloads = () => dlPromise || (dlPromise = (window.claude && window.claude.use) ? window.claude.use('downloads').catch(() => null) : Promise.resolve(null));
+  $('shotShare').addEventListener('click', async () => {
+    try {
+      await navigator.share({ files: [new File([shotBlob], 'mi-tabla-lo-rustico.png', { type: 'image/png' })], text: 'Mi tabla Lo Rústico' });
+    } catch (e) {
+      if (e && e.name !== 'AbortError') { $('shotShare').hidden = true; $('shotMsg').textContent = 'Acá no se puede compartir directo: mantené apretada la imagen para guardarla.'; }
+    }
+  });
+  $('shotSave').addEventListener('click', async () => {
+    const dl = await claudeDownloads();
+    try { await dl.save({ filename: 'mi-tabla-lo-rustico.png', data: shotBlob }); $('shotMsg').textContent = '¡Guardada! Ahora mandámela por WhatsApp.'; }
+    catch (e) { if (!e || e.code !== 'declined') { $('shotSave').hidden = true; $('shotMsg').textContent = 'No se pudo guardar acá: mantené apretada la imagen.'; } }
+  });
+  // ---- Para Leo: pega el mensaje del pedido y se vuelve a armar la tabla (con foto) ----
+  $('leoBtn').addEventListener('click', () => { $('leoMsg').textContent = ''; $('leoBox').hidden = false; $('leoTxt').focus(); });
+  $('leoClose').addEventListener('click', () => { $('leoBox').hidden = true; });
+  $('leoGo').addEventListener('click', () => {
+    const txt = $('leoTxt').value, byCode = {};
+    Object.entries(CODES).forEach(([id, c]) => { byCode[c] = id; });
+    const line = k => (txt.split('\n').find(l => l.replace(/^[•\-\s*]+/, '').toLowerCase().startsWith(k)) || '');
+    const tabla = line('tabla:'), dib = line('dibujo:'), texto = line('texto:'), seg = line('segunda frase:');
+    const mc = (tabla.match(/\bT\d{2}\b/) || [])[0];
+    if (!mc || !byCode[mc]) { $('leoMsg').textContent = 'No encontré el código de la tabla (T01, T02…). ¿Pegaste el mensaje completo?'; return; }
+    S.model = byCode[mc];
+    const dc = (dib.match(/\b(ES|EC|FR|PA|MA|MU|PE)\d{2}\b/) || [])[0];
+    if (dc && byCode[dc]) S.design = byCode[dc];
+    else if (/sin dibujo/i.test(dib)) S.design = 'ninguno';
+    else if (/mi idea/i.test(dib)) S.design = 'propia';
+    S.size = /grande/i.test(dib) ? 'grande' : 'chico';
+    const parts = dib.split(/\s[–-]\s/);
+    const pn = (parts[parts.length - 1] || '').trim();
+    const p = positions.find(q => q.size === S.size && q.name === pn) || positions.find(q => q.size === S.size);
+    S.pos = p.id;
+    const tm = texto.match(/"([^"]*)"\s*\(letra\s+([^)]+)\)/);
+    S.text = tm ? tm[1] : '';
+    if (tm) { const f = fonts.find(x => x.name.toLowerCase() === tm[2].trim().toLowerCase()); if (f) S.font = f.id; }
+    const sm = seg.match(/"([^"]*)"/); S.text2 = sm ? sm[1] : '';
+    $('txt') && ($('txt').value = S.text); $('txt2') && ($('txt2').value = S.text2);
+    S.step = 3; $('leoBox').hidden = true; render();
+    setTimeout(() => openShot(false), 500);
+  });
+  $('shotClose').addEventListener('click', () => { $('shot').hidden = true; });
+  $('shot').addEventListener('click', e => { if (e.target === $('shot')) $('shot').hidden = true; });
+
+  function esc(s) { return s.replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])); }
+  function fitText(el) {
+    // achica la letra si no entra
+    el.style.fontSize = '';
+    let size = parseFloat(getComputedStyle(el).fontSize) * (parseFloat(el.dataset.scale) || 1), guard = 0;
+    el.style.fontSize = size + 'px';
+    // mido el texto de verdad (ancho y alto) y lo achico hasta que entre en su lugar dentro de la tabla
+    const rg = document.createRange();
+    const fits = () => { rg.selectNodeContents(el); const r = rg.getBoundingClientRect(), c = el.getBoundingClientRect();
+                         return r.width <= c.width + 0.5 && r.height <= c.height * 1.25; };
+    while (!fits() && size > 6 && guard++ < 80) { size *= 0.94; el.style.fontSize = size + 'px'; }
+  }
+  if (document.fonts) document.fonts.addEventListener && document.fonts.addEventListener('loadingdone', () => render());
+  window.addEventListener('resize', () => { [$('txtOut'), $('txtOut2')].forEach(t => { if (!t.hidden) fitText(t); }); });
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(render);
+  // Entrando desde la página web: catalogo.html#futbol abre directo esa categoría de dibujos
+  const h = decodeURIComponent((location.hash || '').slice(1));
+  if (categories.some(c => c.id === h)) { S.cat = h; if (h === 'solo') S.design = 'ninguno'; S.step = 1; }
+  // Entrando desde el link "Ver mi tabla" de un pedido: armo esa tabla y muestro la foto
+  renderProductos();
+  const desdePedido = leerLinkTabla(h);
+  render();
+  if (desdePedido) setTimeout(async () => {
+    await openShot(false);
+    $('shotTitle').textContent = '📋 Así armó la tabla el cliente'; $('shotTitle').hidden = false;
+    $('shotHint').innerHTML = '<b>Mantené apretada la imagen</b> para guardarla. Abajo de la foto están los códigos de la tabla y del dibujo.';
+  }, 900);
+})();
+</script>
+</body></html>
