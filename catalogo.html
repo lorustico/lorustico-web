@@ -406,7 +406,10 @@
   const WA = '5493795582013';
   const fmt = n => n ? '$' + n.toLocaleString('es-AR') : 'A consultar';
   // con dibujo propio el precio arranca en el de la tabla y puede subir según el dibujo ($25.000 o $30.000 en pino)
-  const priceText = m => S.design === 'propia' && m.price ? 'Desde ' + fmt(m.price) : fmt(m.price);
+  // dibujo grande al centro en pino: $28.000 (Leo + Edu, 10/12/2026); el chico queda en el precio de la tabla
+  const GRANDE_PINO = 28000;
+  const total = m => m.price && m.wood === 'Pino' && S.design !== 'ninguno' && S.size === 'grande' ? Math.max(m.price, GRANDE_PINO) : m.price;
+  const priceText = m => S.design === 'propia' && total(m) ? 'Desde ' + fmt(total(m)) : fmt(total(m));
 
   // ---- formas de tabla (vista previa) ----
   // Canaleta como la hace Leo: arriba, costado derecho y abajo; del lado de los agujeros no va.
@@ -641,8 +644,8 @@
     sBL: { x:13, y:66, w:16, h:25 }    // chico, punta de abajo a la izquierda
   };
   const sizes = [
-    { id:'chico',  name:'Chico, en una punta', hint:'El más pedido' },
-    { id:'grande', name:'Grande, en el centro', hint:'' }
+    { id:'chico',  name:'Chico, en una punta', hint:'El más pedido · en pino $20.000' },
+    { id:'grande', name:'Grande, en el centro', hint:'En pino $28.000' }
   ];
   const positions = [
     { id:'s-tr-tl', size:'chico', name:'Dibujo arriba a la derecha, nombre arriba a la izquierda', a:'sTR', t1:'TL', t2:'BC' },
