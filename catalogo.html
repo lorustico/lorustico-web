@@ -1229,4 +1229,61 @@
   }, 900);
 })();
 </script>
+<script>
+  // ESTADÍSTICAS AMPLIADAS (abacus.jasoncameron.dev, mismo servicio gratis que el contador de visitas).
+  // Solo suma en lorustico.com.ar. De dónde vienen y celu/compu: una vez por sesión.
+  // Clics a WhatsApp y a "Armá tu tabla": cada clic. Si abacus falla, la página sigue igual.
+  (function () {
+    try {
+      if (!/(^|\.)lorustico\.com\.ar$/.test(location.hostname)) return;
+      const PAGINA = 'catalogo';
+      const sumar = function (clave) {
+        try {
+          fetch('https://abacus.jasoncameron.dev/hit/lorustico.com.ar/' + clave, { keepalive: true }).catch(function () {});
+        } catch (e) {}
+      };
+      const unaVez = function (marca) {
+        try {
+          if (sessionStorage.getItem(marca)) return false;
+          sessionStorage.setItem(marca, '1');
+          return true;
+        } catch (e) { return false; }
+      };
+      // Los links de pedido que Leo abre ("Ver mi tabla", #tabla=...) no cuentan como visita.
+      const esLinkDePedido = (location.hash || '').indexOf('#tabla=') === 0;
+      if (!esLinkDePedido) {
+        if (unaVez('lr-origen')) {
+          const r = (new URLSearchParams(location.search).get('r') || '').toLowerCase();
+          const porParam = { fb: 'facebook', ig: 'instagram', tt: 'tiktok', wa: 'whatsapp' }[r];
+          let red = porParam;
+          if (!red) {
+            let host = '';
+            try { host = document.referrer ? new URL(document.referrer).hostname.toLowerCase() : ''; } catch (e) {}
+            if (!host || /(^|\.)lorustico\.com\.ar$/.test(host)) red = 'directo';
+            else if (/(^|\.)(facebook\.com|fb\.me|fb\.com)$/.test(host)) red = 'facebook';
+            else if (/(^|\.)instagram\.com$/.test(host)) red = 'instagram';
+            else if (/(^|\.)tiktok\.com$/.test(host)) red = 'tiktok';
+            else if (/(^|\.)(wa\.me|whatsapp\.com|whatsapp\.net)$/.test(host)) red = 'whatsapp';
+            else if (/(^|\.)google\./.test(host)) red = 'google';
+            else red = 'otro';
+          }
+          sumar('ref-' + red);
+          const esCelu = window.innerWidth < 900 || /Mobi|Android|iPhone|iPad|iPod/i.test(navigator.userAgent);
+          sumar(esCelu ? 'dev-celu' : 'dev-compu');
+        }
+        if (unaVez('lr-pag-' + PAGINA)) sumar('pag-' + PAGINA);
+      }
+      document.addEventListener('click', function (e) {
+        try {
+          const a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+          if (!a || a.getAttribute('aria-disabled') === 'true') return;
+          const href = a.getAttribute('href') || '';
+          // El link que aparece abajo de la foto es el mismo pedido: no lo cuento dos veces.
+          if (/wa\.me\//.test(href) && !a.closest('#shotHint')) sumar('clic-whatsapp');
+          else if (PAGINA === 'inicio' && /^catalogo\.html/.test(href)) sumar('clic-armar');
+        } catch (err) {}
+      }, true);
+    } catch (e) {}
+  })();
+</script>
 </body></html>
