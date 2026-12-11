@@ -353,8 +353,6 @@
         <button type="button" class="photo-btn" id="photoBtn">📷 Ver la foto de mi tabla</button>
         <div class="copyrow">
           <span>WhatsApp: <span class="num">379 558-2013</span></span>
-          <button type="button" id="copy">Copiar pedido</button>
-          <span id="copyMsg" role="status"></span>
         </div>
         <textarea id="msgFallback" readonly hidden aria-label="Texto del pedido"></textarea>
       </div>
@@ -800,11 +798,6 @@
   $('back').addEventListener('click', () => { if (S.step > 0) { S.step--; render(); scrollTop(); } });
   function scrollTop() { $('steps').scrollIntoView({behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block:'start'}); }
 
-  $('copy').addEventListener('click', () => {
-    const msg = message();
-    const done = ok => { $('copyMsg').textContent = ok ? 'Pedido copiado' : 'Copialo de acá abajo'; $('msgFallback').hidden = ok; if (!ok) { $('msgFallback').value = msg; $('msgFallback').select(); } };
-    try { navigator.clipboard.writeText(msg).then(() => done(true), () => done(false)); } catch (_) { done(false); }
-  });
 
   // ---- lógica ----
   const model = () => models.find(m => m.id === S.model);
