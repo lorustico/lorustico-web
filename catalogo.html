@@ -1119,17 +1119,9 @@
       try { const b = await boardPhoto(); if (b) readyFile = new File([b], 'mi-tabla-lo-rustico.png', { type: 'image/png' }); } catch (_) {}
     }, 500);
   }
-  $('wa').addEventListener('click', e => {
-    if (shareBroken || !readyFile) return;              // computadora o sin foto lista: va directo al chat con el texto
-    e.preventDefault();
-    navigator.share({ files: [readyFile], text: message() }).catch(err => {
-      if (err && err.name === 'AbortError') return;      // el cliente cerró el menú: no pasa nada
-      shareBroken = true;                                 // este celular no deja compartir desde acá: uso el chat directo
-      $('shot').hidden = false; $('shotTitle').hidden = true; $('shotImg').hidden = true;
-      $('shotShare').hidden = true; $('shotSave').hidden = true;
-      $('shotHint').innerHTML = `<a class="wa" href="${$('wa').href}" target="_blank" rel="noopener">Abrir WhatsApp y mandar el pedido</a>`;
-    });
-  });
+  // 11/12/2026 (Leo): el botón verde va SIEMPRE directo al chat de Lo Rústico (wa.me) con el pedido.
+  // Antes en el celu abría el menú Compartir para mandar la foto y no iba directo al número.
+  // La foto igual le llega a Leo: el mensaje trae el link "Ver mi tabla" que la rearma.
   async function openShot(afterOrder) {
     $('shotMsg').textContent = '';
     $('shotTitle').hidden = !afterOrder;
