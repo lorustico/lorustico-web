@@ -1023,6 +1023,14 @@
           const r = (new URLSearchParams(location.search).get('r') || '').toLowerCase();
           const porParam = { fb: 'facebook', ig: 'instagram', tt: 'tiktok', wa: 'whatsapp' }[r];
           let red = porParam;
+          // Las apps abren la web en su propio navegador y no dicen de dónde viene: se reconoce por el navegador de la app
+          if (!red) {
+            const ua = navigator.userAgent || '';
+            if (/Instagram/i.test(ua)) red = 'instagram';
+            else if (/FBAN|FBAV|FB_IAB|FBIOS|FB4A/i.test(ua)) red = 'facebook';
+            else if (/musical_ly|TikTok|BytedanceWebview|trill/i.test(ua)) red = 'tiktok';
+            else if (/[?&]fbclid=/.test(location.search)) red = 'facebook';
+          }
           if (!red) {
             let host = '';
             try { host = document.referrer ? new URL(document.referrer).hostname.toLowerCase() : ''; } catch (e) {}
