@@ -217,6 +217,32 @@
   .tambien span { font-size: .9rem; color: var(--tinta-suave); }
   @media (max-width: 800px) { .tambien { grid-template-columns: 1fr; } }
 
+
+  /* muro de trabajos entregados (muchas fotos chiquitas en movimiento) */
+  .muro { background: #2a160a; color: #f6ead6; padding: 54px 0 46px; overflow: hidden; }
+  .muro .cab { text-align: center; padding: 0 20px 26px; }
+  .muro .cab h2 { color: #ffe6a8; }
+  .muro .cab p { color: #e9d6b8; max-width: 640px; margin: 8px auto 0; }
+  .muro .fila { display: flex; gap: 6px; width: max-content; margin-bottom: 6px; animation: muro-izq 90s linear infinite; }
+  .muro .fila.der { animation-name: muro-der; animation-duration: 110s; }
+  .muro .fila img { width: 96px; height: 96px; object-fit: cover; border-radius: 6px; display: block; }
+  @keyframes muro-izq { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+  @keyframes muro-der { from { transform: translateX(-50%); } to { transform: translateX(0); } }
+  .muro .pie { text-align: center; margin-top: 22px; }
+  @media (max-width: 700px) { .muro .fila img { width: 72px; height: 72px; } }
+  @media (prefers-reduced-motion: reduce) { .muro .fila { animation: none; } }
+  .muro .fila img { cursor: zoom-in; }
+  .muro:hover .fila { animation-play-state: paused; }
+  .visor { position: fixed; inset: 0; z-index: 9999; background: rgba(15,6,2,.92); display: none; align-items: center; justify-content: center; padding: 20px; }
+  .visor.abierto { display: flex; }
+  .visor img { max-width: min(92vw, 900px); max-height: 82vh; border-radius: 10px; box-shadow: 0 10px 40px rgba(0,0,0,.6); }
+  .visor button { position: absolute; background: rgba(255,230,168,.15); color: #ffe6a8; border: 1px solid rgba(255,230,168,.4); border-radius: 50%; width: 52px; height: 52px; font-size: 28px; line-height: 1; cursor: pointer; }
+  .visor .cerrar { top: 16px; right: 16px; }
+  .visor .ant { left: 12px; top: 50%; margin-top: -26px; }
+  .visor .sig { right: 12px; top: 50%; margin-top: -26px; }
+  .visor .pie-v { position: absolute; bottom: 18px; left: 0; right: 0; text-align: center; color: #e9d6b8; font-size: .95rem; }
+  .visor .pie-v a { color: #ffe6a8; font-weight: 700; }
+
   /* galería de trabajos reales */
   .galeria { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; }
   .galeria figure { margin: 0; background: rgba(255,250,241,.7); border: 1px solid rgba(42,22,10,.1); border-radius: 14px; padding: 16px 14px 12px; display: grid; gap: 10px; min-width: 0; }
@@ -527,6 +553,47 @@
   </section>
 
   <!-- DISEÑOS (categorías como el catálogo) -->
+
+  <!-- MURO DE TRABAJOS ENTREGADOS (fotos reales, s/trabajos/) -->
+  <section class="muro" id="entregados" aria-labelledby="t-muro">
+    <div class="cab"><span class="eyebrow">Fotos reales · desde 2021</span><h2 id="t-muro">Cientos de tablas ya entregadas</h2>
+      <p>Cada una con su nombre, su escudo o su frase. La tuya puede ser la próxima.</p></div>
+    <div id="muro-filas"></div>
+    <div class="visor" id="visor" role="dialog" aria-label="Foto de una tabla entregada">
+      <button class="cerrar" type="button" aria-label="Cerrar">×</button>
+      <button class="ant" type="button" aria-label="Foto anterior">‹</button>
+      <img alt="Tabla grabada entregada">
+      <button class="sig" type="button" aria-label="Foto siguiente">›</button>
+      <div class="pie-v">¿Te gusta? <a href="catalogo.html">Armá la tuya</a></div>
+    </div>
+
+<script>
+(function(){
+  var F=["t001.webp", "t002.webp", "t003.webp", "t004.webp", "t005.webp", "t006.webp", "t007.webp", "t008.webp", "t009.webp", "t010.webp", "t011.webp", "t012.webp", "t013.webp", "t014.webp", "t015.webp", "t016.webp", "t017.webp", "t018.webp", "t019.webp", "t020.webp", "t021.webp", "t022.webp", "t023.webp", "t024.webp", "t025.webp", "t026.webp", "t027.webp", "t028.webp", "t029.webp", "t030.webp", "t031.webp", "t032.webp", "t033.webp", "t034.webp", "t035.webp", "t036.webp", "t037.webp", "t038.webp", "t039.webp", "t040.webp", "t041.webp", "t042.webp", "t043.webp", "t044.webp", "t045.webp", "t046.webp", "t047.webp", "t048.webp", "t049.webp", "t050.webp", "t051.webp", "t052.webp", "t053.webp", "t054.webp", "t055.webp", "t056.webp", "t057.webp", "t058.webp", "t059.webp", "t060.webp", "t061.webp", "t062.webp", "t063.webp", "t064.webp", "t065.webp", "t066.webp", "t067.webp", "t068.webp", "t069.webp", "t070.webp", "t071.webp", "t072.webp", "t074.webp", "t075.webp", "t076.webp", "t077.webp", "t078.webp", "t079.webp", "t080.webp", "t081.webp", "t082.webp", "t083.webp", "t084.webp", "t085.webp", "t086.webp", "t087.webp", "t088.webp", "t089.webp", "t090.webp", "t091.webp", "t092.webp", "t093.webp", "t094.webp", "t095.webp", "t096.webp", "t097.webp", "t098.webp", "t099.webp", "t100.webp", "t102.webp", "t103.webp", "t104.webp", "t105.webp", "t106.webp", "t107.webp", "t108.webp", "t109.webp", "t110.webp", "t111.webp", "t112.webp", "t113.webp", "t114.webp", "t115.webp", "t116.webp", "t117.webp", "t118.webp", "t119.webp", "t120.webp", "t121.webp", "t122.webp", "t123.webp", "t124.webp", "t125.webp", "t126.webp", "t127.webp", "t128.webp", "t129.webp", "t130.webp", "t131.webp", "t132.webp", "t133.webp", "t134.webp", "t135.webp", "t136.webp", "t137.webp", "t138.webp", "t139.webp", "t140.webp", "t141.webp", "t142.webp", "t143.webp", "t144.webp", "t145.webp", "t146.webp", "t147.webp", "t148.webp", "t149.webp", "t150.webp", "t151.webp", "t152.webp", "t153.webp", "t154.webp", "t155.webp", "t156.webp", "t157.webp", "t158.webp", "t159.webp", "t160.webp", "t161.webp", "t162.webp", "t163.webp", "t164.webp", "t167.webp", "t168.webp", "t169.webp", "t170.webp", "t171.webp", "t172.webp", "t175.webp", "t176.webp", "t177.webp", "t178.webp", "t179.webp", "t180.webp", "t181.webp", "t182.webp", "t183.webp", "t184.webp", "t185.webp", "t186.webp", "t187.webp", "t188.webp", "t189.webp", "t190.webp", "t191.webp", "t192.webp", "t193.webp", "t194.webp", "t195.webp", "t196.webp", "t197.webp", "t198.webp", "t199.webp", "t200.webp"], c=document.getElementById('muro-filas'); if(!c) return;
+  function mezcla(a,seed){a=a.slice();for(var i=a.length-1;i>0;i--){seed=(seed*9301+49297)%233280;var j=Math.floor(seed/233280*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}
+  var filas=window.innerWidth<700?4:3, por=Math.ceil(F.length/filas);
+  for(var r=0;r<filas;r++){
+    var d=document.createElement('div'); d.className='fila'+(r%2?' der':'');
+    var parte=mezcla(F,r*77+11).slice(0,Math.max(por,40)), h='';
+    parte.concat(parte).forEach(function(n){h+='<img src="s/trabajos/'+n+'" alt="Tabla grabada entregada" decoding="async">';});
+    d.innerHTML=h; c.appendChild(d);
+  }
+  var v=document.getElementById('visor'), vi=v.querySelector('img'), act=0;
+  function ver(i){act=(i+F.length)%F.length; vi.src='s/trabajos/g/'+F[act]; v.classList.add('abierto');}
+  c.addEventListener('click',function(e){var im=e.target.closest('img'); if(!im) return; ver(F.indexOf(im.getAttribute('src').split('/').pop()));});
+  v.querySelector('.cerrar').onclick=function(){v.classList.remove('abierto');};
+  v.querySelector('.ant').onclick=function(e){e.stopPropagation();ver(act-1);};
+  v.querySelector('.sig').onclick=function(e){e.stopPropagation();ver(act+1);};
+  v.addEventListener('click',function(e){if(e.target===v) v.classList.remove('abierto');});
+  document.addEventListener('keydown',function(e){if(!v.classList.contains('abierto'))return; if(e.key==='Escape')v.classList.remove('abierto'); if(e.key==='ArrowLeft')ver(act-1); if(e.key==='ArrowRight')ver(act+1);});
+  var x0=null; v.addEventListener('touchstart',function(e){x0=e.touches[0].clientX;},{passive:true});
+  v.addEventListener('touchend',function(e){if(x0===null)return; var dx=e.changedTouches[0].clientX-x0; if(Math.abs(dx)>40) ver(act+(dx<0?1:-1)); x0=null;});
+})();
+</script>
+
+    <div class="pie"><a class="btn btn-oro" href="catalogo.html">Armá la tuya</a></div>
+  </section>
+
   <section class="claro sec" id="disenos">
     <div class="wrap">
       <div class="cabeza">
